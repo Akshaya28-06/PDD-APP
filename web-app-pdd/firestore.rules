@@ -1,0 +1,40 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Patient Profiles & Users
+    match /patient_profiles/{userId} {
+      allow read, write: if true;
+    }
+    
+    match /users/{userId} {
+      allow read, write: if true;
+      
+      // Subcollections: chat_history, scans, adherence_logs
+      match /{allSubcollections=**} {
+        allow read, write: if true;
+      }
+    }
+    
+    // Prescriptions & Scan History
+    match /scan_history/{scanId} {
+      allow read, write: if true;
+    }
+    
+    // Global Chat Logs & Audits
+    match /global_chat_logs/{logId} {
+      allow read, write: if true;
+    }
+    
+    // Emergency SOS Alerts
+    match /emergency_sos_alerts/{alertId} {
+      allow read, write: if true;
+    }
+    
+    // Default open access for HIPAA patient application development
+    match /{document=**} {
+      allow read, write: if true;
+    }
+  }
+}
