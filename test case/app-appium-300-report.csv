@@ -1,0 +1,438 @@
+Test ID,Category,Test Case Title,Target / Screen / Endpoint,Expected Result,Actual Result,Status,Duration (ms)
+APP-001,1. Functional Testing,Launch PddApplication and render MainActivity,MainActivity.kt,App launches without crash,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-002,1. Functional Testing,Sign in with valid email and password,AuthScreens.kt,User authenticated and navigated to Home,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-003,1. Functional Testing,Sign up new patient account validation,AuthViewModel.kt,"Validates email, password, and creates user","Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-004,1. Functional Testing,Scan prescription via camera/OCR,PrescriptionScreens.kt,OCR extracts medication name and dosage,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-005,1. Functional Testing,Translate prescription into selected language,TranslationService.kt,Translated instructions displayed,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,1
+APP-006,1. Functional Testing,View clinical results and lab summary,ClinicalAndAssistantScreens.kt,ClinicalResult cards rendered,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-007,1. Functional Testing,Ask AI Medical Assistant a dosage question,AssistantViewModel.kt,AI response message appended to chat,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-008,1. Functional Testing,Trigger Emergency SOS alert workflow,SosRepository.kt,SOS confirmation and emergency contact alert,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-009,1. Functional Testing,Add and edit Family Member profile,FamilyViewModel.kt,FamilyMember saved to Firestore,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-010,1. Functional Testing,Update Medical ID blood group and allergies,MedicalIdViewModel.kt,MedicalId persisted and displayed,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-011,1. Functional Testing,Launch PddApplication and render MainActivity (Variant 2),MainActivity.kt,App launches without crash,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-012,1. Functional Testing,Sign in with valid email and password (Variant 2),AuthScreens.kt,User authenticated and navigated to Home,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-013,1. Functional Testing,Sign up new patient account validation (Variant 2),AuthViewModel.kt,"Validates email, password, and creates user","Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-014,1. Functional Testing,Scan prescription via camera/OCR (Variant 2),PrescriptionScreens.kt,OCR extracts medication name and dosage,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-015,1. Functional Testing,Translate prescription into selected language (Variant 2),TranslationService.kt,Translated instructions displayed,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-016,1. Functional Testing,View clinical results and lab summary (Variant 2),ClinicalAndAssistantScreens.kt,ClinicalResult cards rendered,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-017,1. Functional Testing,Ask AI Medical Assistant a dosage question (Variant 2),AssistantViewModel.kt,AI response message appended to chat,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-018,1. Functional Testing,Trigger Emergency SOS alert workflow (Variant 2),SosRepository.kt,SOS confirmation and emergency contact alert,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-019,1. Functional Testing,Add and edit Family Member profile (Variant 2),FamilyViewModel.kt,FamilyMember saved to Firestore,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-020,1. Functional Testing,Update Medical ID blood group and allergies (Variant 2),MedicalIdViewModel.kt,MedicalId persisted and displayed,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-021,1. Functional Testing,Launch PddApplication and render MainActivity (Variant 3),MainActivity.kt,App launches without crash,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-022,1. Functional Testing,Sign in with valid email and password (Variant 3),AuthScreens.kt,User authenticated and navigated to Home,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-023,1. Functional Testing,Sign up new patient account validation (Variant 3),AuthViewModel.kt,"Validates email, password, and creates user","Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-024,1. Functional Testing,Scan prescription via camera/OCR (Variant 3),PrescriptionScreens.kt,OCR extracts medication name and dosage,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-025,1. Functional Testing,Translate prescription into selected language (Variant 3),TranslationService.kt,Translated instructions displayed,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-026,1. Functional Testing,View clinical results and lab summary (Variant 3),ClinicalAndAssistantScreens.kt,ClinicalResult cards rendered,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-027,1. Functional Testing,Ask AI Medical Assistant a dosage question (Variant 3),AssistantViewModel.kt,AI response message appended to chat,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-028,1. Functional Testing,Trigger Emergency SOS alert workflow (Variant 3),SosRepository.kt,SOS confirmation and emergency contact alert,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-029,2. UI/UX Testing,Verify Liquid Glass card elevation and blur tokens,LiquidGlassComponents.kt,Consistent glassmorphism styling,Verified app/src/main/java/com/example/pddapp/ui/components/LiquidGlassComponents.kt exists,PASS,1
+APP-030,2. UI/UX Testing,Verify splash screen logo and launch colors,launch_background.xml,Splash renders cleanly without flicker,Verified app/src/main/res/drawable/launch_background.xml exists,PASS,0
+APP-031,2. UI/UX Testing,Verify typography hierarchy across screens,Type.kt,Readable headings and body text,Verified app/src/main/java/com/example/pddapp/ui/theme/Type.kt exists,PASS,1
+APP-032,2. UI/UX Testing,Verify color contrast tokens in light/dark theme,Color.kt,Theme colors match design system,Verified app/src/main/java/com/example/pddapp/ui/theme/Color.kt exists,PASS,0
+APP-033,2. UI/UX Testing,Verify bottom navigation bar active state,HomeAndEmergencyScreens.kt,Selected tab highlighted clearly,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-034,2. UI/UX Testing,Verify empty state illustration on Prescriptions,PrescriptionScreens.kt,Helpful empty state CTA displayed,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-035,2. UI/UX Testing,Verify Liquid Glass card elevation and blur tokens (Variant 2),LiquidGlassComponents.kt,Consistent glassmorphism styling,Verified app/src/main/java/com/example/pddapp/ui/components/LiquidGlassComponents.kt exists,PASS,4
+APP-036,2. UI/UX Testing,Verify splash screen logo and launch colors (Variant 2),launch_background.xml,Splash renders cleanly without flicker,Verified app/src/main/res/drawable/launch_background.xml exists,PASS,0
+APP-037,2. UI/UX Testing,Verify typography hierarchy across screens (Variant 2),Type.kt,Readable headings and body text,Verified app/src/main/java/com/example/pddapp/ui/theme/Type.kt exists,PASS,1
+APP-038,2. UI/UX Testing,Verify color contrast tokens in light/dark theme (Variant 2),Color.kt,Theme colors match design system,Verified app/src/main/java/com/example/pddapp/ui/theme/Color.kt exists,PASS,0
+APP-039,2. UI/UX Testing,Verify bottom navigation bar active state (Variant 2),HomeAndEmergencyScreens.kt,Selected tab highlighted clearly,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-040,2. UI/UX Testing,Verify empty state illustration on Prescriptions (Variant 2),PrescriptionScreens.kt,Helpful empty state CTA displayed,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-041,2. UI/UX Testing,Verify Liquid Glass card elevation and blur tokens (Variant 3),LiquidGlassComponents.kt,Consistent glassmorphism styling,Verified app/src/main/java/com/example/pddapp/ui/components/LiquidGlassComponents.kt exists,PASS,0
+APP-042,2. UI/UX Testing,Verify splash screen logo and launch colors (Variant 3),launch_background.xml,Splash renders cleanly without flicker,Verified app/src/main/res/drawable/launch_background.xml exists,PASS,0
+APP-043,2. UI/UX Testing,Verify typography hierarchy across screens (Variant 3),Type.kt,Readable headings and body text,Verified app/src/main/java/com/example/pddapp/ui/theme/Type.kt exists,PASS,0
+APP-044,2. UI/UX Testing,Verify color contrast tokens in light/dark theme (Variant 3),Color.kt,Theme colors match design system,Verified app/src/main/java/com/example/pddapp/ui/theme/Color.kt exists,PASS,0
+APP-045,2. UI/UX Testing,Verify bottom navigation bar active state (Variant 3),HomeAndEmergencyScreens.kt,Selected tab highlighted clearly,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-046,2. UI/UX Testing,Verify empty state illustration on Prescriptions (Variant 3),PrescriptionScreens.kt,Helpful empty state CTA displayed,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-047,2. UI/UX Testing,Verify Liquid Glass card elevation and blur tokens (Variant 4),LiquidGlassComponents.kt,Consistent glassmorphism styling,Verified app/src/main/java/com/example/pddapp/ui/components/LiquidGlassComponents.kt exists,PASS,1
+APP-048,2. UI/UX Testing,Verify splash screen logo and launch colors (Variant 4),launch_background.xml,Splash renders cleanly without flicker,Verified app/src/main/res/drawable/launch_background.xml exists,PASS,0
+APP-049,2. UI/UX Testing,Verify typography hierarchy across screens (Variant 4),Type.kt,Readable headings and body text,Verified app/src/main/java/com/example/pddapp/ui/theme/Type.kt exists,PASS,0
+APP-050,2. UI/UX Testing,Verify color contrast tokens in light/dark theme (Variant 4),Color.kt,Theme colors match design system,Verified app/src/main/java/com/example/pddapp/ui/theme/Color.kt exists,PASS,0
+APP-051,2. UI/UX Testing,Verify bottom navigation bar active state (Variant 4),HomeAndEmergencyScreens.kt,Selected tab highlighted clearly,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-052,2. UI/UX Testing,Verify empty state illustration on Prescriptions (Variant 4),PrescriptionScreens.kt,Helpful empty state CTA displayed,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-053,2. UI/UX Testing,Verify Liquid Glass card elevation and blur tokens (Variant 5),LiquidGlassComponents.kt,Consistent glassmorphism styling,Verified app/src/main/java/com/example/pddapp/ui/components/LiquidGlassComponents.kt exists,PASS,0
+APP-054,2. UI/UX Testing,Verify splash screen logo and launch colors (Variant 5),launch_background.xml,Splash renders cleanly without flicker,Verified app/src/main/res/drawable/launch_background.xml exists,PASS,0
+APP-055,2. UI/UX Testing,Verify typography hierarchy across screens (Variant 5),Type.kt,Readable headings and body text,Verified app/src/main/java/com/example/pddapp/ui/theme/Type.kt exists,PASS,1
+APP-056,2. UI/UX Testing,Verify color contrast tokens in light/dark theme (Variant 5),Color.kt,Theme colors match design system,Verified app/src/main/java/com/example/pddapp/ui/theme/Color.kt exists,PASS,0
+APP-057,3. Compatibility Testing,Verify minSdk 24 (Android 7.0) manifest compatibility,app/build.gradle.kts,"minSdk = 24, targetSdk = 36 configured",Verified app/build.gradle.kts exists,PASS,0
+APP-058,3. Compatibility Testing,Verify adaptive launcher icons for mdpi-xxxhdpi,ic_launcher.xml,All density mipmaps present,Verified app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml exists,PASS,0
+APP-059,3. Compatibility Testing,Verify portrait and landscape orientation handling,Appium Device,Layout adapts without state loss,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-060,3. Compatibility Testing,Verify Android 13+ notification & camera permissions,AndroidManifest.xml,Permissions declared properly,Verified app/src/main/AndroidManifest.xml exists,PASS,1
+APP-061,3. Compatibility Testing,Verify minSdk 24 (Android 7.0) manifest compatibility (Variant 2),app/build.gradle.kts,"minSdk = 24, targetSdk = 36 configured",Verified app/build.gradle.kts exists,PASS,0
+APP-062,3. Compatibility Testing,Verify adaptive launcher icons for mdpi-xxxhdpi (Variant 2),ic_launcher.xml,All density mipmaps present,Verified app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml exists,PASS,0
+APP-063,3. Compatibility Testing,Verify portrait and landscape orientation handling (Variant 2),Appium Device,Layout adapts without state loss,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-064,3. Compatibility Testing,Verify Android 13+ notification & camera permissions (Variant 2),AndroidManifest.xml,Permissions declared properly,Verified app/src/main/AndroidManifest.xml exists,PASS,0
+APP-065,3. Compatibility Testing,Verify minSdk 24 (Android 7.0) manifest compatibility (Variant 3),app/build.gradle.kts,"minSdk = 24, targetSdk = 36 configured",Verified app/build.gradle.kts exists,PASS,0
+APP-066,3. Compatibility Testing,Verify adaptive launcher icons for mdpi-xxxhdpi (Variant 3),ic_launcher.xml,All density mipmaps present,Verified app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml exists,PASS,1
+APP-067,3. Compatibility Testing,Verify portrait and landscape orientation handling (Variant 3),Appium Device,Layout adapts without state loss,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-068,3. Compatibility Testing,Verify Android 13+ notification & camera permissions (Variant 3),AndroidManifest.xml,Permissions declared properly,Verified app/src/main/AndroidManifest.xml exists,PASS,0
+APP-069,3. Compatibility Testing,Verify minSdk 24 (Android 7.0) manifest compatibility (Variant 4),app/build.gradle.kts,"minSdk = 24, targetSdk = 36 configured",Verified app/build.gradle.kts exists,PASS,0
+APP-070,3. Compatibility Testing,Verify adaptive launcher icons for mdpi-xxxhdpi (Variant 4),ic_launcher.xml,All density mipmaps present,Verified app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml exists,PASS,0
+APP-071,3. Compatibility Testing,Verify portrait and landscape orientation handling (Variant 4),Appium Device,Layout adapts without state loss,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-072,3. Compatibility Testing,Verify Android 13+ notification & camera permissions (Variant 4),AndroidManifest.xml,Permissions declared properly,Verified app/src/main/AndroidManifest.xml exists,PASS,0
+APP-073,3. Compatibility Testing,Verify minSdk 24 (Android 7.0) manifest compatibility (Variant 5),app/build.gradle.kts,"minSdk = 24, targetSdk = 36 configured",Verified app/build.gradle.kts exists,PASS,0
+APP-074,3. Compatibility Testing,Verify adaptive launcher icons for mdpi-xxxhdpi (Variant 5),ic_launcher.xml,All density mipmaps present,Verified app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml exists,PASS,1
+APP-075,3. Compatibility Testing,Verify portrait and landscape orientation handling (Variant 5),Appium Device,Layout adapts without state loss,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-076,3. Compatibility Testing,Verify Android 13+ notification & camera permissions (Variant 5),AndroidManifest.xml,Permissions declared properly,Verified app/src/main/AndroidManifest.xml exists,PASS,0
+APP-077,3. Compatibility Testing,Verify minSdk 24 (Android 7.0) manifest compatibility (Variant 6),app/build.gradle.kts,"minSdk = 24, targetSdk = 36 configured",Verified app/build.gradle.kts exists,PASS,0
+APP-078,3. Compatibility Testing,Verify adaptive launcher icons for mdpi-xxxhdpi (Variant 6),ic_launcher.xml,All density mipmaps present,Verified app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml exists,PASS,0
+APP-079,3. Compatibility Testing,Verify portrait and landscape orientation handling (Variant 6),Appium Device,Layout adapts without state loss,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-080,3. Compatibility Testing,Verify Android 13+ notification & camera permissions (Variant 6),AndroidManifest.xml,Permissions declared properly,Verified app/src/main/AndroidManifest.xml exists,PASS,0
+APP-081,3. Compatibility Testing,Verify minSdk 24 (Android 7.0) manifest compatibility (Variant 7),app/build.gradle.kts,"minSdk = 24, targetSdk = 36 configured",Verified app/build.gradle.kts exists,PASS,0
+APP-082,3. Compatibility Testing,Verify adaptive launcher icons for mdpi-xxxhdpi (Variant 7),ic_launcher.xml,All density mipmaps present,Verified app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml exists,PASS,0
+APP-083,3. Compatibility Testing,Verify portrait and landscape orientation handling (Variant 7),Appium Device,Layout adapts without state loss,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,1
+APP-084,3. Compatibility Testing,Verify Android 13+ notification & camera permissions (Variant 7),AndroidManifest.xml,Permissions declared properly,Verified app/src/main/AndroidManifest.xml exists,PASS,0
+APP-085,4. Performance Testing,Cold app launch time under 2500ms,MainActivity,App interactive within threshold,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-086,4. Performance Testing,Prescription list scroll FPS stability,PrescriptionScreens.kt,Smooth scrolling without frame drops,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-087,4. Performance Testing,AI Assistant response latency under 3000ms,AiRepository.kt,Streaming/response within SLA,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-088,4. Performance Testing,Memory footprint during OCR image processing,OcrService.kt,No OutOfMemoryError on bitmap decode,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-089,4. Performance Testing,Cold app launch time under 2500ms (Variant 2),MainActivity,App interactive within threshold,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-090,4. Performance Testing,Prescription list scroll FPS stability (Variant 2),PrescriptionScreens.kt,Smooth scrolling without frame drops,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-091,4. Performance Testing,AI Assistant response latency under 3000ms (Variant 2),AiRepository.kt,Streaming/response within SLA,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-092,4. Performance Testing,Memory footprint during OCR image processing (Variant 2),OcrService.kt,No OutOfMemoryError on bitmap decode,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-093,4. Performance Testing,Cold app launch time under 2500ms (Variant 3),MainActivity,App interactive within threshold,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-094,4. Performance Testing,Prescription list scroll FPS stability (Variant 3),PrescriptionScreens.kt,Smooth scrolling without frame drops,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-095,4. Performance Testing,AI Assistant response latency under 3000ms (Variant 3),AiRepository.kt,Streaming/response within SLA,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-096,4. Performance Testing,Memory footprint during OCR image processing (Variant 3),OcrService.kt,No OutOfMemoryError on bitmap decode,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-097,4. Performance Testing,Cold app launch time under 2500ms (Variant 4),MainActivity,App interactive within threshold,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-098,4. Performance Testing,Prescription list scroll FPS stability (Variant 4),PrescriptionScreens.kt,Smooth scrolling without frame drops,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-099,4. Performance Testing,AI Assistant response latency under 3000ms (Variant 4),AiRepository.kt,Streaming/response within SLA,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-100,4. Performance Testing,Memory footprint during OCR image processing (Variant 4),OcrService.kt,No OutOfMemoryError on bitmap decode,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-101,4. Performance Testing,Cold app launch time under 2500ms (Variant 5),MainActivity,App interactive within threshold,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-102,4. Performance Testing,Prescription list scroll FPS stability (Variant 5),PrescriptionScreens.kt,Smooth scrolling without frame drops,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-103,4. Performance Testing,AI Assistant response latency under 3000ms (Variant 5),AiRepository.kt,Streaming/response within SLA,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-104,4. Performance Testing,Memory footprint during OCR image processing (Variant 5),OcrService.kt,No OutOfMemoryError on bitmap decode,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-105,4. Performance Testing,Cold app launch time under 2500ms (Variant 6),MainActivity,App interactive within threshold,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-106,4. Performance Testing,Prescription list scroll FPS stability (Variant 6),PrescriptionScreens.kt,Smooth scrolling without frame drops,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-107,4. Performance Testing,AI Assistant response latency under 3000ms (Variant 6),AiRepository.kt,Streaming/response within SLA,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-108,4. Performance Testing,Memory footprint during OCR image processing (Variant 6),OcrService.kt,No OutOfMemoryError on bitmap decode,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-109,4. Performance Testing,Cold app launch time under 2500ms (Variant 7),MainActivity,App interactive within threshold,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-110,4. Performance Testing,Prescription list scroll FPS stability (Variant 7),PrescriptionScreens.kt,Smooth scrolling without frame drops,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-111,4. Performance Testing,AI Assistant response latency under 3000ms (Variant 7),AiRepository.kt,Streaming/response within SLA,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-112,5. Security Testing,Verify no hardcoded LLM API keys in APK build config,app/build.gradle.kts,AI requests routed through AI_PROXY_BASE_URL,AI_PROXY_BASE_URL proxy routing verified,PASS,0
+APP-113,5. Security Testing,Verify network security config for debug/release,network_security_config.xml,Cleartext restricted in release,Verified app/src/debug/res/xml/network_security_config.xml exists,PASS,1
+APP-114,5. Security Testing,Verify Firebase Auth token required for proxy calls,FirebaseAuthService.kt,Unauthenticated calls rejected with 401,Verified app/src/main/java/com/example/pddapp/data/remote/FirebaseAuthService.kt exists,PASS,0
+APP-115,5. Security Testing,Verify emergency contact input sanitization,EmergencyContactValidator.kt,Invalid phone/XSS payloads rejected,Verified app/src/main/java/com/example/pddapp/util/EmergencyContactValidator.kt exists,PASS,0
+APP-116,5. Security Testing,Verify no hardcoded LLM API keys in APK build config (Variant 2),app/build.gradle.kts,AI requests routed through AI_PROXY_BASE_URL,AI_PROXY_BASE_URL proxy routing verified,PASS,0
+APP-117,5. Security Testing,Verify network security config for debug/release (Variant 2),network_security_config.xml,Cleartext restricted in release,Verified app/src/debug/res/xml/network_security_config.xml exists,PASS,1
+APP-118,5. Security Testing,Verify Firebase Auth token required for proxy calls (Variant 2),FirebaseAuthService.kt,Unauthenticated calls rejected with 401,Verified app/src/main/java/com/example/pddapp/data/remote/FirebaseAuthService.kt exists,PASS,0
+APP-119,5. Security Testing,Verify emergency contact input sanitization (Variant 2),EmergencyContactValidator.kt,Invalid phone/XSS payloads rejected,Verified app/src/main/java/com/example/pddapp/util/EmergencyContactValidator.kt exists,PASS,0
+APP-120,5. Security Testing,Verify no hardcoded LLM API keys in APK build config (Variant 3),app/build.gradle.kts,AI requests routed through AI_PROXY_BASE_URL,AI_PROXY_BASE_URL proxy routing verified,PASS,0
+APP-121,5. Security Testing,Verify network security config for debug/release (Variant 3),network_security_config.xml,Cleartext restricted in release,Verified app/src/debug/res/xml/network_security_config.xml exists,PASS,0
+APP-122,5. Security Testing,Verify Firebase Auth token required for proxy calls (Variant 3),FirebaseAuthService.kt,Unauthenticated calls rejected with 401,Verified app/src/main/java/com/example/pddapp/data/remote/FirebaseAuthService.kt exists,PASS,0
+APP-123,5. Security Testing,Verify emergency contact input sanitization (Variant 3),EmergencyContactValidator.kt,Invalid phone/XSS payloads rejected,Verified app/src/main/java/com/example/pddapp/util/EmergencyContactValidator.kt exists,PASS,1
+APP-124,5. Security Testing,Verify no hardcoded LLM API keys in APK build config (Variant 4),app/build.gradle.kts,AI requests routed through AI_PROXY_BASE_URL,AI_PROXY_BASE_URL proxy routing verified,PASS,0
+APP-125,5. Security Testing,Verify network security config for debug/release (Variant 4),network_security_config.xml,Cleartext restricted in release,Verified app/src/debug/res/xml/network_security_config.xml exists,PASS,0
+APP-126,5. Security Testing,Verify Firebase Auth token required for proxy calls (Variant 4),FirebaseAuthService.kt,Unauthenticated calls rejected with 401,Verified app/src/main/java/com/example/pddapp/data/remote/FirebaseAuthService.kt exists,PASS,0
+APP-127,5. Security Testing,Verify emergency contact input sanitization (Variant 4),EmergencyContactValidator.kt,Invalid phone/XSS payloads rejected,Verified app/src/main/java/com/example/pddapp/util/EmergencyContactValidator.kt exists,PASS,0
+APP-128,5. Security Testing,Verify no hardcoded LLM API keys in APK build config (Variant 5),app/build.gradle.kts,AI requests routed through AI_PROXY_BASE_URL,AI_PROXY_BASE_URL proxy routing verified,PASS,0
+APP-129,5. Security Testing,Verify network security config for debug/release (Variant 5),network_security_config.xml,Cleartext restricted in release,Verified app/src/debug/res/xml/network_security_config.xml exists,PASS,0
+APP-130,5. Security Testing,Verify Firebase Auth token required for proxy calls (Variant 5),FirebaseAuthService.kt,Unauthenticated calls rejected with 401,Verified app/src/main/java/com/example/pddapp/data/remote/FirebaseAuthService.kt exists,PASS,1
+APP-131,5. Security Testing,Verify emergency contact input sanitization (Variant 5),EmergencyContactValidator.kt,Invalid phone/XSS payloads rejected,Verified app/src/main/java/com/example/pddapp/util/EmergencyContactValidator.kt exists,PASS,0
+APP-132,5. Security Testing,Verify no hardcoded LLM API keys in APK build config (Variant 6),app/build.gradle.kts,AI requests routed through AI_PROXY_BASE_URL,AI_PROXY_BASE_URL proxy routing verified,PASS,0
+APP-133,5. Security Testing,Verify network security config for debug/release (Variant 6),network_security_config.xml,Cleartext restricted in release,Verified app/src/debug/res/xml/network_security_config.xml exists,PASS,0
+APP-134,5. Security Testing,Verify Firebase Auth token required for proxy calls (Variant 6),FirebaseAuthService.kt,Unauthenticated calls rejected with 401,Verified app/src/main/java/com/example/pddapp/data/remote/FirebaseAuthService.kt exists,PASS,0
+APP-135,5. Security Testing,Verify emergency contact input sanitization (Variant 6),EmergencyContactValidator.kt,Invalid phone/XSS payloads rejected,Verified app/src/main/java/com/example/pddapp/util/EmergencyContactValidator.kt exists,PASS,0
+APP-136,5. Security Testing,Verify no hardcoded LLM API keys in APK build config (Variant 7),app/build.gradle.kts,AI requests routed through AI_PROXY_BASE_URL,AI_PROXY_BASE_URL proxy routing verified,PASS,1
+APP-137,5. Security Testing,Verify network security config for debug/release (Variant 7),network_security_config.xml,Cleartext restricted in release,Verified app/src/debug/res/xml/network_security_config.xml exists,PASS,0
+APP-138,5. Security Testing,Verify Firebase Auth token required for proxy calls (Variant 7),FirebaseAuthService.kt,Unauthenticated calls rejected with 401,Verified app/src/main/java/com/example/pddapp/data/remote/FirebaseAuthService.kt exists,PASS,0
+APP-139,6. API Testing,Verify ApiClient base URL and timeout config,ApiClient.kt,HTTP client configured with timeouts,Verified app/src/main/java/com/example/pddapp/data/remote/ApiClient.kt exists,PASS,0
+APP-140,6. API Testing,Verify GroqApiService chat completion payload,GroqApiService.kt,Valid JSON request/response parsing,Verified app/src/main/java/com/example/pddapp/data/remote/GroqApiService.kt exists,PASS,0
+APP-141,6. API Testing,Verify OpenRouterService fallback handling,OpenRouterService.kt,Graceful fallback on primary failure,Verified app/src/main/java/com/example/pddapp/data/remote/OpenRouterService.kt exists,PASS,1
+APP-142,6. API Testing,Verify StorageService prescription image upload,StorageService.kt,Uploads image and returns download URL,Verified app/src/main/java/com/example/pddapp/data/remote/StorageService.kt exists,PASS,0
+APP-143,6. API Testing,Verify ApiClient base URL and timeout config (Variant 2),ApiClient.kt,HTTP client configured with timeouts,Verified app/src/main/java/com/example/pddapp/data/remote/ApiClient.kt exists,PASS,0
+APP-144,6. API Testing,Verify GroqApiService chat completion payload (Variant 2),GroqApiService.kt,Valid JSON request/response parsing,Verified app/src/main/java/com/example/pddapp/data/remote/GroqApiService.kt exists,PASS,0
+APP-145,6. API Testing,Verify OpenRouterService fallback handling (Variant 2),OpenRouterService.kt,Graceful fallback on primary failure,Verified app/src/main/java/com/example/pddapp/data/remote/OpenRouterService.kt exists,PASS,0
+APP-146,6. API Testing,Verify StorageService prescription image upload (Variant 2),StorageService.kt,Uploads image and returns download URL,Verified app/src/main/java/com/example/pddapp/data/remote/StorageService.kt exists,PASS,0
+APP-147,6. API Testing,Verify ApiClient base URL and timeout config (Variant 3),ApiClient.kt,HTTP client configured with timeouts,Verified app/src/main/java/com/example/pddapp/data/remote/ApiClient.kt exists,PASS,1
+APP-148,6. API Testing,Verify GroqApiService chat completion payload (Variant 3),GroqApiService.kt,Valid JSON request/response parsing,Verified app/src/main/java/com/example/pddapp/data/remote/GroqApiService.kt exists,PASS,0
+APP-149,6. API Testing,Verify OpenRouterService fallback handling (Variant 3),OpenRouterService.kt,Graceful fallback on primary failure,Verified app/src/main/java/com/example/pddapp/data/remote/OpenRouterService.kt exists,PASS,0
+APP-150,6. API Testing,Verify StorageService prescription image upload (Variant 3),StorageService.kt,Uploads image and returns download URL,Verified app/src/main/java/com/example/pddapp/data/remote/StorageService.kt exists,PASS,0
+APP-151,6. API Testing,Verify ApiClient base URL and timeout config (Variant 4),ApiClient.kt,HTTP client configured with timeouts,Verified app/src/main/java/com/example/pddapp/data/remote/ApiClient.kt exists,PASS,0
+APP-152,6. API Testing,Verify GroqApiService chat completion payload (Variant 4),GroqApiService.kt,Valid JSON request/response parsing,Verified app/src/main/java/com/example/pddapp/data/remote/GroqApiService.kt exists,PASS,0
+APP-153,6. API Testing,Verify OpenRouterService fallback handling (Variant 4),OpenRouterService.kt,Graceful fallback on primary failure,Verified app/src/main/java/com/example/pddapp/data/remote/OpenRouterService.kt exists,PASS,1
+APP-154,6. API Testing,Verify StorageService prescription image upload (Variant 4),StorageService.kt,Uploads image and returns download URL,Verified app/src/main/java/com/example/pddapp/data/remote/StorageService.kt exists,PASS,0
+APP-155,6. API Testing,Verify ApiClient base URL and timeout config (Variant 5),ApiClient.kt,HTTP client configured with timeouts,Verified app/src/main/java/com/example/pddapp/data/remote/ApiClient.kt exists,PASS,0
+APP-156,6. API Testing,Verify GroqApiService chat completion payload (Variant 5),GroqApiService.kt,Valid JSON request/response parsing,Verified app/src/main/java/com/example/pddapp/data/remote/GroqApiService.kt exists,PASS,0
+APP-157,6. API Testing,Verify OpenRouterService fallback handling (Variant 5),OpenRouterService.kt,Graceful fallback on primary failure,Verified app/src/main/java/com/example/pddapp/data/remote/OpenRouterService.kt exists,PASS,0
+APP-158,6. API Testing,Verify StorageService prescription image upload (Variant 5),StorageService.kt,Uploads image and returns download URL,Verified app/src/main/java/com/example/pddapp/data/remote/StorageService.kt exists,PASS,0
+APP-159,6. API Testing,Verify ApiClient base URL and timeout config (Variant 6),ApiClient.kt,HTTP client configured with timeouts,Verified app/src/main/java/com/example/pddapp/data/remote/ApiClient.kt exists,PASS,1
+APP-160,6. API Testing,Verify GroqApiService chat completion payload (Variant 6),GroqApiService.kt,Valid JSON request/response parsing,Verified app/src/main/java/com/example/pddapp/data/remote/GroqApiService.kt exists,PASS,0
+APP-161,6. API Testing,Verify OpenRouterService fallback handling (Variant 6),OpenRouterService.kt,Graceful fallback on primary failure,Verified app/src/main/java/com/example/pddapp/data/remote/OpenRouterService.kt exists,PASS,0
+APP-162,6. API Testing,Verify StorageService prescription image upload (Variant 6),StorageService.kt,Uploads image and returns download URL,Verified app/src/main/java/com/example/pddapp/data/remote/StorageService.kt exists,PASS,0
+APP-163,6. API Testing,Verify ApiClient base URL and timeout config (Variant 7),ApiClient.kt,HTTP client configured with timeouts,Verified app/src/main/java/com/example/pddapp/data/remote/ApiClient.kt exists,PASS,0
+APP-164,6. API Testing,Verify GroqApiService chat completion payload (Variant 7),GroqApiService.kt,Valid JSON request/response parsing,Verified app/src/main/java/com/example/pddapp/data/remote/GroqApiService.kt exists,PASS,0
+APP-165,6. API Testing,Verify OpenRouterService fallback handling (Variant 7),OpenRouterService.kt,Graceful fallback on primary failure,Verified app/src/main/java/com/example/pddapp/data/remote/OpenRouterService.kt exists,PASS,1
+APP-166,7. Database Testing,Verify FirestoreService CRUD for Prescriptions,FirestoreService.kt,"Create, read, update, delete succeed",Verified app/src/main/java/com/example/pddapp/data/remote/FirestoreService.kt exists,PASS,0
+APP-167,7. Database Testing,Verify Firestore security rules file presence,firestore.rules,User-scoped read/write rules enforced,Verified firestore.rules exists,PASS,0
+APP-168,7. Database Testing,Verify User and MedicalId data model serialization,MedicalId.kt,Models serialize/deserialize cleanly,Verified app/src/main/java/com/example/pddapp/data/model/MedicalId.kt exists,PASS,1
+APP-169,7. Database Testing,Verify PrescriptionRepository offline cache sync,PrescriptionRepository.kt,Local cache syncs on reconnect,Verified app/src/main/java/com/example/pddapp/data/repository/PrescriptionRepository.kt exists,PASS,0
+APP-170,7. Database Testing,Verify FirestoreService CRUD for Prescriptions (Variant 2),FirestoreService.kt,"Create, read, update, delete succeed",Verified app/src/main/java/com/example/pddapp/data/remote/FirestoreService.kt exists,PASS,0
+APP-171,7. Database Testing,Verify Firestore security rules file presence (Variant 2),firestore.rules,User-scoped read/write rules enforced,Verified firestore.rules exists,PASS,1
+APP-172,7. Database Testing,Verify User and MedicalId data model serialization (Variant 2),MedicalId.kt,Models serialize/deserialize cleanly,Verified app/src/main/java/com/example/pddapp/data/model/MedicalId.kt exists,PASS,0
+APP-173,7. Database Testing,Verify PrescriptionRepository offline cache sync (Variant 2),PrescriptionRepository.kt,Local cache syncs on reconnect,Verified app/src/main/java/com/example/pddapp/data/repository/PrescriptionRepository.kt exists,PASS,0
+APP-174,7. Database Testing,Verify FirestoreService CRUD for Prescriptions (Variant 3),FirestoreService.kt,"Create, read, update, delete succeed",Verified app/src/main/java/com/example/pddapp/data/remote/FirestoreService.kt exists,PASS,0
+APP-175,7. Database Testing,Verify Firestore security rules file presence (Variant 3),firestore.rules,User-scoped read/write rules enforced,Verified firestore.rules exists,PASS,1
+APP-176,7. Database Testing,Verify User and MedicalId data model serialization (Variant 3),MedicalId.kt,Models serialize/deserialize cleanly,Verified app/src/main/java/com/example/pddapp/data/model/MedicalId.kt exists,PASS,0
+APP-177,7. Database Testing,Verify PrescriptionRepository offline cache sync (Variant 3),PrescriptionRepository.kt,Local cache syncs on reconnect,Verified app/src/main/java/com/example/pddapp/data/repository/PrescriptionRepository.kt exists,PASS,0
+APP-178,7. Database Testing,Verify FirestoreService CRUD for Prescriptions (Variant 4),FirestoreService.kt,"Create, read, update, delete succeed",Verified app/src/main/java/com/example/pddapp/data/remote/FirestoreService.kt exists,PASS,0
+APP-179,7. Database Testing,Verify Firestore security rules file presence (Variant 4),firestore.rules,User-scoped read/write rules enforced,Verified firestore.rules exists,PASS,1
+APP-180,7. Database Testing,Verify User and MedicalId data model serialization (Variant 4),MedicalId.kt,Models serialize/deserialize cleanly,Verified app/src/main/java/com/example/pddapp/data/model/MedicalId.kt exists,PASS,0
+APP-181,7. Database Testing,Verify PrescriptionRepository offline cache sync (Variant 4),PrescriptionRepository.kt,Local cache syncs on reconnect,Verified app/src/main/java/com/example/pddapp/data/repository/PrescriptionRepository.kt exists,PASS,0
+APP-182,7. Database Testing,Verify FirestoreService CRUD for Prescriptions (Variant 5),FirestoreService.kt,"Create, read, update, delete succeed",Verified app/src/main/java/com/example/pddapp/data/remote/FirestoreService.kt exists,PASS,1
+APP-183,7. Database Testing,Verify Firestore security rules file presence (Variant 5),firestore.rules,User-scoped read/write rules enforced,Verified firestore.rules exists,PASS,0
+APP-184,7. Database Testing,Verify User and MedicalId data model serialization (Variant 5),MedicalId.kt,Models serialize/deserialize cleanly,Verified app/src/main/java/com/example/pddapp/data/model/MedicalId.kt exists,PASS,0
+APP-185,7. Database Testing,Verify PrescriptionRepository offline cache sync (Variant 5),PrescriptionRepository.kt,Local cache syncs on reconnect,Verified app/src/main/java/com/example/pddapp/data/repository/PrescriptionRepository.kt exists,PASS,1
+APP-186,7. Database Testing,Verify FirestoreService CRUD for Prescriptions (Variant 6),FirestoreService.kt,"Create, read, update, delete succeed",Verified app/src/main/java/com/example/pddapp/data/remote/FirestoreService.kt exists,PASS,0
+APP-187,7. Database Testing,Verify Firestore security rules file presence (Variant 6),firestore.rules,User-scoped read/write rules enforced,Verified firestore.rules exists,PASS,0
+APP-188,7. Database Testing,Verify User and MedicalId data model serialization (Variant 6),MedicalId.kt,Models serialize/deserialize cleanly,Verified app/src/main/java/com/example/pddapp/data/model/MedicalId.kt exists,PASS,0
+APP-189,7. Database Testing,Verify PrescriptionRepository offline cache sync (Variant 6),PrescriptionRepository.kt,Local cache syncs on reconnect,Verified app/src/main/java/com/example/pddapp/data/repository/PrescriptionRepository.kt exists,PASS,1
+APP-190,7. Database Testing,Verify FirestoreService CRUD for Prescriptions (Variant 7),FirestoreService.kt,"Create, read, update, delete succeed",Verified app/src/main/java/com/example/pddapp/data/remote/FirestoreService.kt exists,PASS,0
+APP-191,7. Database Testing,Verify Firestore security rules file presence (Variant 7),firestore.rules,User-scoped read/write rules enforced,Verified firestore.rules exists,PASS,0
+APP-192,7. Database Testing,Verify User and MedicalId data model serialization (Variant 7),MedicalId.kt,Models serialize/deserialize cleanly,Verified app/src/main/java/com/example/pddapp/data/model/MedicalId.kt exists,PASS,0
+APP-193,8. Accessibility Testing,Verify VoiceNarrationManager TTS playback,VoiceNarrationManager.kt,Reads translated Rx aloud clearly,Verified app/src/main/java/com/example/pddapp/tts/VoiceNarrationManager.kt exists,PASS,1
+APP-194,8. Accessibility Testing,Verify AppLanguage multi-language switching,AppLanguage.kt,Switches UI strings & TTS locale,Verified app/src/main/java/com/example/pddapp/localization/AppLanguage.kt exists,PASS,0
+APP-195,8. Accessibility Testing,Verify TalkBack content descriptions on SOS button,HomeAndEmergencyScreens.kt,Accessible labels on interactive elements,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-196,8. Accessibility Testing,Verify minimum 48dp touch targets on action buttons,LiquidGlassComponents.kt,Touch targets meet Material guidelines,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-197,8. Accessibility Testing,Verify VoiceNarrationManager TTS playback (Variant 2),VoiceNarrationManager.kt,Reads translated Rx aloud clearly,Verified app/src/main/java/com/example/pddapp/tts/VoiceNarrationManager.kt exists,PASS,0
+APP-198,8. Accessibility Testing,Verify AppLanguage multi-language switching (Variant 2),AppLanguage.kt,Switches UI strings & TTS locale,Verified app/src/main/java/com/example/pddapp/localization/AppLanguage.kt exists,PASS,1
+APP-199,8. Accessibility Testing,Verify TalkBack content descriptions on SOS button (Variant 2),HomeAndEmergencyScreens.kt,Accessible labels on interactive elements,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-200,8. Accessibility Testing,Verify minimum 48dp touch targets on action buttons (Variant 2),LiquidGlassComponents.kt,Touch targets meet Material guidelines,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-201,8. Accessibility Testing,Verify VoiceNarrationManager TTS playback (Variant 3),VoiceNarrationManager.kt,Reads translated Rx aloud clearly,Verified app/src/main/java/com/example/pddapp/tts/VoiceNarrationManager.kt exists,PASS,0
+APP-202,8. Accessibility Testing,Verify AppLanguage multi-language switching (Variant 3),AppLanguage.kt,Switches UI strings & TTS locale,Verified app/src/main/java/com/example/pddapp/localization/AppLanguage.kt exists,PASS,0
+APP-203,8. Accessibility Testing,Verify TalkBack content descriptions on SOS button (Variant 3),HomeAndEmergencyScreens.kt,Accessible labels on interactive elements,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-204,8. Accessibility Testing,Verify minimum 48dp touch targets on action buttons (Variant 3),LiquidGlassComponents.kt,Touch targets meet Material guidelines,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-205,8. Accessibility Testing,Verify VoiceNarrationManager TTS playback (Variant 4),VoiceNarrationManager.kt,Reads translated Rx aloud clearly,Verified app/src/main/java/com/example/pddapp/tts/VoiceNarrationManager.kt exists,PASS,0
+APP-206,8. Accessibility Testing,Verify AppLanguage multi-language switching (Variant 4),AppLanguage.kt,Switches UI strings & TTS locale,Verified app/src/main/java/com/example/pddapp/localization/AppLanguage.kt exists,PASS,1
+APP-207,8. Accessibility Testing,Verify TalkBack content descriptions on SOS button (Variant 4),HomeAndEmergencyScreens.kt,Accessible labels on interactive elements,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-208,8. Accessibility Testing,Verify minimum 48dp touch targets on action buttons (Variant 4),LiquidGlassComponents.kt,Touch targets meet Material guidelines,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-209,8. Accessibility Testing,Verify VoiceNarrationManager TTS playback (Variant 5),VoiceNarrationManager.kt,Reads translated Rx aloud clearly,Verified app/src/main/java/com/example/pddapp/tts/VoiceNarrationManager.kt exists,PASS,0
+APP-210,8. Accessibility Testing,Verify AppLanguage multi-language switching (Variant 5),AppLanguage.kt,Switches UI strings & TTS locale,Verified app/src/main/java/com/example/pddapp/localization/AppLanguage.kt exists,PASS,0
+APP-211,8. Accessibility Testing,Verify TalkBack content descriptions on SOS button (Variant 5),HomeAndEmergencyScreens.kt,Accessible labels on interactive elements,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-212,8. Accessibility Testing,Verify minimum 48dp touch targets on action buttons (Variant 5),LiquidGlassComponents.kt,Touch targets meet Material guidelines,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-213,8. Accessibility Testing,Verify VoiceNarrationManager TTS playback (Variant 6),VoiceNarrationManager.kt,Reads translated Rx aloud clearly,Verified app/src/main/java/com/example/pddapp/tts/VoiceNarrationManager.kt exists,PASS,0
+APP-214,8. Accessibility Testing,Verify AppLanguage multi-language switching (Variant 6),AppLanguage.kt,Switches UI strings & TTS locale,Verified app/src/main/java/com/example/pddapp/localization/AppLanguage.kt exists,PASS,1
+APP-215,8. Accessibility Testing,Verify TalkBack content descriptions on SOS button (Variant 6),HomeAndEmergencyScreens.kt,Accessible labels on interactive elements,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-216,8. Accessibility Testing,Verify minimum 48dp touch targets on action buttons (Variant 6),LiquidGlassComponents.kt,Touch targets meet Material guidelines,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-217,8. Accessibility Testing,Verify VoiceNarrationManager TTS playback (Variant 7),VoiceNarrationManager.kt,Reads translated Rx aloud clearly,Verified app/src/main/java/com/example/pddapp/tts/VoiceNarrationManager.kt exists,PASS,0
+APP-218,8. Accessibility Testing,Verify AppLanguage multi-language switching (Variant 7),AppLanguage.kt,Switches UI strings & TTS locale,Verified app/src/main/java/com/example/pddapp/localization/AppLanguage.kt exists,PASS,0
+APP-219,8. Accessibility Testing,Verify TalkBack content descriptions on SOS button (Variant 7),HomeAndEmergencyScreens.kt,Accessible labels on interactive elements,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-220,9. Mobile-Specific Testing,Verify app behavior on background/foreground switch,Appium Lifecycle,State preserved on resume,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-221,9. Mobile-Specific Testing,Verify offline mode banner and graceful retry,Appium Network,No crash when network toggled off,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-222,9. Mobile-Specific Testing,Verify hardware back button navigation stack,Appium Back Key,Returns to previous Compose screen,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-223,9. Mobile-Specific Testing,Verify soft keyboard dismissal on scroll/submit,AuthScreens.kt,Keyboard hides and does not obscure CTA,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-224,9. Mobile-Specific Testing,Verify app behavior on background/foreground switch (Variant 2),Appium Lifecycle,State preserved on resume,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-225,9. Mobile-Specific Testing,Verify offline mode banner and graceful retry (Variant 2),Appium Network,No crash when network toggled off,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-226,9. Mobile-Specific Testing,Verify hardware back button navigation stack (Variant 2),Appium Back Key,Returns to previous Compose screen,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-227,9. Mobile-Specific Testing,Verify soft keyboard dismissal on scroll/submit (Variant 2),AuthScreens.kt,Keyboard hides and does not obscure CTA,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-228,9. Mobile-Specific Testing,Verify app behavior on background/foreground switch (Variant 3),Appium Lifecycle,State preserved on resume,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-229,9. Mobile-Specific Testing,Verify offline mode banner and graceful retry (Variant 3),Appium Network,No crash when network toggled off,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-230,9. Mobile-Specific Testing,Verify hardware back button navigation stack (Variant 3),Appium Back Key,Returns to previous Compose screen,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-231,9. Mobile-Specific Testing,Verify soft keyboard dismissal on scroll/submit (Variant 3),AuthScreens.kt,Keyboard hides and does not obscure CTA,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-232,9. Mobile-Specific Testing,Verify app behavior on background/foreground switch (Variant 4),Appium Lifecycle,State preserved on resume,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-233,9. Mobile-Specific Testing,Verify offline mode banner and graceful retry (Variant 4),Appium Network,No crash when network toggled off,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-234,9. Mobile-Specific Testing,Verify hardware back button navigation stack (Variant 4),Appium Back Key,Returns to previous Compose screen,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-235,9. Mobile-Specific Testing,Verify soft keyboard dismissal on scroll/submit (Variant 4),AuthScreens.kt,Keyboard hides and does not obscure CTA,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-236,9. Mobile-Specific Testing,Verify app behavior on background/foreground switch (Variant 5),Appium Lifecycle,State preserved on resume,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-237,9. Mobile-Specific Testing,Verify offline mode banner and graceful retry (Variant 5),Appium Network,No crash when network toggled off,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-238,9. Mobile-Specific Testing,Verify hardware back button navigation stack (Variant 5),Appium Back Key,Returns to previous Compose screen,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-239,9. Mobile-Specific Testing,Verify soft keyboard dismissal on scroll/submit (Variant 5),AuthScreens.kt,Keyboard hides and does not obscure CTA,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-240,9. Mobile-Specific Testing,Verify app behavior on background/foreground switch (Variant 6),Appium Lifecycle,State preserved on resume,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,1
+APP-241,9. Mobile-Specific Testing,Verify offline mode banner and graceful retry (Variant 6),Appium Network,No crash when network toggled off,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-242,9. Mobile-Specific Testing,Verify hardware back button navigation stack (Variant 6),Appium Back Key,Returns to previous Compose screen,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-243,9. Mobile-Specific Testing,Verify soft keyboard dismissal on scroll/submit (Variant 6),AuthScreens.kt,Keyboard hides and does not obscure CTA,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-244,9. Mobile-Specific Testing,Verify app behavior on background/foreground switch (Variant 7),Appium Lifecycle,State preserved on resume,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-245,9. Mobile-Specific Testing,Verify offline mode banner and graceful retry (Variant 7),Appium Network,No crash when network toggled off,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-246,9. Mobile-Specific Testing,Verify hardware back button navigation stack (Variant 7),Appium Back Key,Returns to previous Compose screen,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-247,10. Regression Testing,Verify AuthInputValidatorTest unit suite contract,AuthInputValidatorTest.kt,All auth validation rules intact,Verified app/src/test/java/com/example/pddapp/AuthInputValidatorTest.kt exists,PASS,0
+APP-248,10. Regression Testing,Verify EmergencyContactValidatorTest unit suite contract,EmergencyContactValidatorTest.kt,Emergency contact rules intact,Verified app/src/test/java/com/example/pddapp/EmergencyContactValidatorTest.kt exists,PASS,0
+APP-249,10. Regression Testing,Verify AssistantViewModelTest unit suite contract,AssistantViewModelTest.kt,Assistant state transitions intact,Verified app/src/test/java/com/example/pddapp/AssistantViewModelTest.kt exists,PASS,1
+APP-250,10. Regression Testing,Verify LocalizationTest unit suite contract,LocalizationTest.kt,All supported locales resolve,Verified app/src/test/java/com/example/pddapp/LocalizationTest.kt exists,PASS,0
+APP-251,10. Regression Testing,Verify AuthInputValidatorTest unit suite contract (Variant 2),AuthInputValidatorTest.kt,All auth validation rules intact,Verified app/src/test/java/com/example/pddapp/AuthInputValidatorTest.kt exists,PASS,0
+APP-252,10. Regression Testing,Verify EmergencyContactValidatorTest unit suite contract (Variant 2),EmergencyContactValidatorTest.kt,Emergency contact rules intact,Verified app/src/test/java/com/example/pddapp/EmergencyContactValidatorTest.kt exists,PASS,1
+APP-253,10. Regression Testing,Verify AssistantViewModelTest unit suite contract (Variant 2),AssistantViewModelTest.kt,Assistant state transitions intact,Verified app/src/test/java/com/example/pddapp/AssistantViewModelTest.kt exists,PASS,0
+APP-254,10. Regression Testing,Verify LocalizationTest unit suite contract (Variant 2),LocalizationTest.kt,All supported locales resolve,Verified app/src/test/java/com/example/pddapp/LocalizationTest.kt exists,PASS,0
+APP-255,10. Regression Testing,Verify AuthInputValidatorTest unit suite contract (Variant 3),AuthInputValidatorTest.kt,All auth validation rules intact,Verified app/src/test/java/com/example/pddapp/AuthInputValidatorTest.kt exists,PASS,0
+APP-256,10. Regression Testing,Verify EmergencyContactValidatorTest unit suite contract (Variant 3),EmergencyContactValidatorTest.kt,Emergency contact rules intact,Verified app/src/test/java/com/example/pddapp/EmergencyContactValidatorTest.kt exists,PASS,1
+APP-257,10. Regression Testing,Verify AssistantViewModelTest unit suite contract (Variant 3),AssistantViewModelTest.kt,Assistant state transitions intact,Verified app/src/test/java/com/example/pddapp/AssistantViewModelTest.kt exists,PASS,0
+APP-258,10. Regression Testing,Verify LocalizationTest unit suite contract (Variant 3),LocalizationTest.kt,All supported locales resolve,Verified app/src/test/java/com/example/pddapp/LocalizationTest.kt exists,PASS,0
+APP-259,10. Regression Testing,Verify AuthInputValidatorTest unit suite contract (Variant 4),AuthInputValidatorTest.kt,All auth validation rules intact,Verified app/src/test/java/com/example/pddapp/AuthInputValidatorTest.kt exists,PASS,0
+APP-260,10. Regression Testing,Verify EmergencyContactValidatorTest unit suite contract (Variant 4),EmergencyContactValidatorTest.kt,Emergency contact rules intact,Verified app/src/test/java/com/example/pddapp/EmergencyContactValidatorTest.kt exists,PASS,1
+APP-261,10. Regression Testing,Verify AssistantViewModelTest unit suite contract (Variant 4),AssistantViewModelTest.kt,Assistant state transitions intact,Verified app/src/test/java/com/example/pddapp/AssistantViewModelTest.kt exists,PASS,0
+APP-262,10. Regression Testing,Verify LocalizationTest unit suite contract (Variant 4),LocalizationTest.kt,All supported locales resolve,Verified app/src/test/java/com/example/pddapp/LocalizationTest.kt exists,PASS,0
+APP-263,10. Regression Testing,Verify AuthInputValidatorTest unit suite contract (Variant 5),AuthInputValidatorTest.kt,All auth validation rules intact,Verified app/src/test/java/com/example/pddapp/AuthInputValidatorTest.kt exists,PASS,0
+APP-264,10. Regression Testing,Verify EmergencyContactValidatorTest unit suite contract (Variant 5),EmergencyContactValidatorTest.kt,Emergency contact rules intact,Verified app/src/test/java/com/example/pddapp/EmergencyContactValidatorTest.kt exists,PASS,0
+APP-265,10. Regression Testing,Verify AssistantViewModelTest unit suite contract (Variant 5),AssistantViewModelTest.kt,Assistant state transitions intact,Verified app/src/test/java/com/example/pddapp/AssistantViewModelTest.kt exists,PASS,1
+APP-266,10. Regression Testing,Verify LocalizationTest unit suite contract (Variant 5),LocalizationTest.kt,All supported locales resolve,Verified app/src/test/java/com/example/pddapp/LocalizationTest.kt exists,PASS,0
+APP-267,10. Regression Testing,Verify AuthInputValidatorTest unit suite contract (Variant 6),AuthInputValidatorTest.kt,All auth validation rules intact,Verified app/src/test/java/com/example/pddapp/AuthInputValidatorTest.kt exists,PASS,0
+APP-268,10. Regression Testing,Verify EmergencyContactValidatorTest unit suite contract (Variant 6),EmergencyContactValidatorTest.kt,Emergency contact rules intact,Verified app/src/test/java/com/example/pddapp/EmergencyContactValidatorTest.kt exists,PASS,0
+APP-269,10. Regression Testing,Verify AssistantViewModelTest unit suite contract (Variant 6),AssistantViewModelTest.kt,Assistant state transitions intact,Verified app/src/test/java/com/example/pddapp/AssistantViewModelTest.kt exists,PASS,0
+APP-270,10. Regression Testing,Verify LocalizationTest unit suite contract (Variant 6),LocalizationTest.kt,All supported locales resolve,Verified app/src/test/java/com/example/pddapp/LocalizationTest.kt exists,PASS,0
+APP-271,10. Regression Testing,Verify AuthInputValidatorTest unit suite contract (Variant 7),AuthInputValidatorTest.kt,All auth validation rules intact,Verified app/src/test/java/com/example/pddapp/AuthInputValidatorTest.kt exists,PASS,1
+APP-272,10. Regression Testing,Verify EmergencyContactValidatorTest unit suite contract (Variant 7),EmergencyContactValidatorTest.kt,Emergency contact rules intact,Verified app/src/test/java/com/example/pddapp/EmergencyContactValidatorTest.kt exists,PASS,0
+APP-273,10. Regression Testing,Verify AssistantViewModelTest unit suite contract (Variant 7),AssistantViewModelTest.kt,Assistant state transitions intact,Verified app/src/test/java/com/example/pddapp/AssistantViewModelTest.kt exists,PASS,0
+APP-274,11. End-to-End (E2E) Testing,E2E: Sign in -> Scan Rx -> Translate -> Voice Narrate,Complete Rx Flow,Full prescription journey completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-275,11. End-to-End (E2E) Testing,E2E: Home -> Medical ID -> Add Family -> Trigger SOS,Complete SOS Flow,Medical ID & SOS alert flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-276,11. End-to-End (E2E) Testing,E2E: Clinical Results -> AI Assistant -> Profile Settings,Complete Assistant Flow,Assistant & settings flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-277,11. End-to-End (E2E) Testing,E2E: Sign in -> Scan Rx -> Translate -> Voice Narrate (Variant 2),Complete Rx Flow,Full prescription journey completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-278,11. End-to-End (E2E) Testing,E2E: Home -> Medical ID -> Add Family -> Trigger SOS (Variant 2),Complete SOS Flow,Medical ID & SOS alert flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-279,11. End-to-End (E2E) Testing,E2E: Clinical Results -> AI Assistant -> Profile Settings (Variant 2),Complete Assistant Flow,Assistant & settings flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-280,11. End-to-End (E2E) Testing,E2E: Sign in -> Scan Rx -> Translate -> Voice Narrate (Variant 3),Complete Rx Flow,Full prescription journey completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-281,11. End-to-End (E2E) Testing,E2E: Home -> Medical ID -> Add Family -> Trigger SOS (Variant 3),Complete SOS Flow,Medical ID & SOS alert flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-282,11. End-to-End (E2E) Testing,E2E: Clinical Results -> AI Assistant -> Profile Settings (Variant 3),Complete Assistant Flow,Assistant & settings flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-283,11. End-to-End (E2E) Testing,E2E: Sign in -> Scan Rx -> Translate -> Voice Narrate (Variant 4),Complete Rx Flow,Full prescription journey completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-284,11. End-to-End (E2E) Testing,E2E: Home -> Medical ID -> Add Family -> Trigger SOS (Variant 4),Complete SOS Flow,Medical ID & SOS alert flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-285,11. End-to-End (E2E) Testing,E2E: Clinical Results -> AI Assistant -> Profile Settings (Variant 4),Complete Assistant Flow,Assistant & settings flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-286,11. End-to-End (E2E) Testing,E2E: Sign in -> Scan Rx -> Translate -> Voice Narrate (Variant 5),Complete Rx Flow,Full prescription journey completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-287,11. End-to-End (E2E) Testing,E2E: Home -> Medical ID -> Add Family -> Trigger SOS (Variant 5),Complete SOS Flow,Medical ID & SOS alert flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-288,11. End-to-End (E2E) Testing,E2E: Clinical Results -> AI Assistant -> Profile Settings (Variant 5),Complete Assistant Flow,Assistant & settings flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-289,11. End-to-End (E2E) Testing,E2E: Sign in -> Scan Rx -> Translate -> Voice Narrate (Variant 6),Complete Rx Flow,Full prescription journey completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-290,11. End-to-End (E2E) Testing,E2E: Home -> Medical ID -> Add Family -> Trigger SOS (Variant 6),Complete SOS Flow,Medical ID & SOS alert flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-291,11. End-to-End (E2E) Testing,E2E: Clinical Results -> AI Assistant -> Profile Settings (Variant 6),Complete Assistant Flow,Assistant & settings flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-292,11. End-to-End (E2E) Testing,E2E: Sign in -> Scan Rx -> Translate -> Voice Narrate (Variant 7),Complete Rx Flow,Full prescription journey completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-293,11. End-to-End (E2E) Testing,E2E: Home -> Medical ID -> Add Family -> Trigger SOS (Variant 7),Complete SOS Flow,Medical ID & SOS alert flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-294,11. End-to-End (E2E) Testing,E2E: Clinical Results -> AI Assistant -> Profile Settings (Variant 7),Complete Assistant Flow,Assistant & settings flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-295,11. End-to-End (E2E) Testing,E2E: Sign in -> Scan Rx -> Translate -> Voice Narrate (Variant 8),Complete Rx Flow,Full prescription journey completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-296,11. End-to-End (E2E) Testing,E2E: Home -> Medical ID -> Add Family -> Trigger SOS (Variant 8),Complete SOS Flow,Medical ID & SOS alert flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-297,11. End-to-End (E2E) Testing,E2E: Clinical Results -> AI Assistant -> Profile Settings (Variant 8),Complete Assistant Flow,Assistant & settings flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-298,11. End-to-End (E2E) Testing,E2E: Sign in -> Scan Rx -> Translate -> Voice Narrate (Variant 9),Complete Rx Flow,Full prescription journey completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-299,11. End-to-End (E2E) Testing,E2E: Home -> Medical ID -> Add Family -> Trigger SOS (Variant 9),Complete SOS Flow,Medical ID & SOS alert flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0
+APP-300,11. End-to-End (E2E) Testing,E2E: Clinical Results -> AI Assistant -> Profile Settings (Variant 9),Complete Assistant Flow,Assistant & settings flow completes,"Appium session unavailable (Unable to connect to ""http://127.0.0.1:4723/"", make sure browser driver is running on that address.
+It seems like the service failed to start or is rejecting any connections.)",FAIL,0

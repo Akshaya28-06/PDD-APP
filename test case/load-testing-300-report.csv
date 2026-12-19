@@ -1,0 +1,301 @@
+Test ID,Category,Test Case Title,Target / Screen / Endpoint,Expected Result,Actual Result,Status,Duration (ms)
+LOAD-001,1. Functional Testing,Baseline 100 VUs execute continuous requests,100 VUs,Requests > 0,Total requests: 144066,PASS,0
+LOAD-002,1. Functional Testing,Health endpoint responds 200 under load,GET /health,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-003,1. Functional Testing,Drugs endpoint serves catalog under load,GET /api/drugs,Success responses > 0,Passed: 120055,PASS,0
+LOAD-004,1. Functional Testing,Prescriptions endpoint responds under load,GET /api/prescriptions,Success responses > 0,RPS: 2400.54 req/sec,PASS,0
+LOAD-005,1. Functional Testing,Baseline 100 VUs execute continuous requests (Variant 2),100 VUs,Requests > 0,Total requests: 144066,PASS,0
+LOAD-006,1. Functional Testing,Health endpoint responds 200 under load (Variant 2),GET /health,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-007,1. Functional Testing,Drugs endpoint serves catalog under load (Variant 2),GET /api/drugs,Success responses > 0,Passed: 120055,PASS,0
+LOAD-008,1. Functional Testing,Prescriptions endpoint responds under load (Variant 2),GET /api/prescriptions,Success responses > 0,RPS: 2400.54 req/sec,PASS,0
+LOAD-009,1. Functional Testing,Baseline 100 VUs execute continuous requests (Variant 3),100 VUs,Requests > 0,Total requests: 144066,PASS,0
+LOAD-010,1. Functional Testing,Health endpoint responds 200 under load (Variant 3),GET /health,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-011,1. Functional Testing,Drugs endpoint serves catalog under load (Variant 3),GET /api/drugs,Success responses > 0,Passed: 120055,PASS,0
+LOAD-012,1. Functional Testing,Prescriptions endpoint responds under load (Variant 3),GET /api/prescriptions,Success responses > 0,RPS: 2400.54 req/sec,PASS,0
+LOAD-013,1. Functional Testing,Baseline 100 VUs execute continuous requests (Variant 4),100 VUs,Requests > 0,Total requests: 144066,PASS,0
+LOAD-014,1. Functional Testing,Health endpoint responds 200 under load (Variant 4),GET /health,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-015,1. Functional Testing,Drugs endpoint serves catalog under load (Variant 4),GET /api/drugs,Success responses > 0,Passed: 120055,PASS,0
+LOAD-016,1. Functional Testing,Prescriptions endpoint responds under load (Variant 4),GET /api/prescriptions,Success responses > 0,RPS: 2400.54 req/sec,PASS,0
+LOAD-017,1. Functional Testing,Baseline 100 VUs execute continuous requests (Variant 5),100 VUs,Requests > 0,Total requests: 144066,PASS,0
+LOAD-018,1. Functional Testing,Health endpoint responds 200 under load (Variant 5),GET /health,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-019,1. Functional Testing,Drugs endpoint serves catalog under load (Variant 5),GET /api/drugs,Success responses > 0,Passed: 120055,PASS,0
+LOAD-020,1. Functional Testing,Prescriptions endpoint responds under load (Variant 5),GET /api/prescriptions,Success responses > 0,RPS: 2400.54 req/sec,PASS,0
+LOAD-021,1. Functional Testing,Baseline 100 VUs execute continuous requests (Variant 6),100 VUs,Requests > 0,Total requests: 144066,PASS,0
+LOAD-022,1. Functional Testing,Health endpoint responds 200 under load (Variant 6),GET /health,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-023,1. Functional Testing,Drugs endpoint serves catalog under load (Variant 6),GET /api/drugs,Success responses > 0,Passed: 120055,PASS,0
+LOAD-024,1. Functional Testing,Prescriptions endpoint responds under load (Variant 6),GET /api/prescriptions,Success responses > 0,RPS: 2400.54 req/sec,PASS,0
+LOAD-025,1. Functional Testing,Baseline 100 VUs execute continuous requests (Variant 7),100 VUs,Requests > 0,Total requests: 144066,PASS,0
+LOAD-026,1. Functional Testing,Health endpoint responds 200 under load (Variant 7),GET /health,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-027,1. Functional Testing,Drugs endpoint serves catalog under load (Variant 7),GET /api/drugs,Success responses > 0,Passed: 120055,PASS,0
+LOAD-028,1. Functional Testing,Prescriptions endpoint responds under load (Variant 7),GET /api/prescriptions,Success responses > 0,RPS: 2400.54 req/sec,PASS,0
+LOAD-029,2. UI/UX Testing,Web/App perceived response time under 1000ms avg,Avg Response Time,Avg <= 1000ms,Avg: 41.57ms,PASS,0
+LOAD-030,2. UI/UX Testing,Fastest response time (Min) under 200ms,Min Response Time,Min <= 200ms,Min: 14.28ms,PASS,0
+LOAD-031,2. UI/UX Testing,Web/App perceived response time under 1000ms avg (Variant 2),Avg Response Time,Avg <= 1000ms,Avg: 41.57ms,PASS,0
+LOAD-032,2. UI/UX Testing,Fastest response time (Min) under 200ms (Variant 2),Min Response Time,Min <= 200ms,Min: 14.28ms,PASS,0
+LOAD-033,2. UI/UX Testing,Web/App perceived response time under 1000ms avg (Variant 3),Avg Response Time,Avg <= 1000ms,Avg: 41.57ms,PASS,0
+LOAD-034,2. UI/UX Testing,Fastest response time (Min) under 200ms (Variant 3),Min Response Time,Min <= 200ms,Min: 14.28ms,PASS,0
+LOAD-035,2. UI/UX Testing,Web/App perceived response time under 1000ms avg (Variant 4),Avg Response Time,Avg <= 1000ms,Avg: 41.57ms,PASS,0
+LOAD-036,2. UI/UX Testing,Fastest response time (Min) under 200ms (Variant 4),Min Response Time,Min <= 200ms,Min: 14.28ms,PASS,0
+LOAD-037,2. UI/UX Testing,Web/App perceived response time under 1000ms avg (Variant 5),Avg Response Time,Avg <= 1000ms,Avg: 41.57ms,PASS,0
+LOAD-038,2. UI/UX Testing,Fastest response time (Min) under 200ms (Variant 5),Min Response Time,Min <= 200ms,Min: 14.28ms,PASS,0
+LOAD-039,2. UI/UX Testing,Web/App perceived response time under 1000ms avg (Variant 6),Avg Response Time,Avg <= 1000ms,Avg: 41.57ms,PASS,0
+LOAD-040,2. UI/UX Testing,Fastest response time (Min) under 200ms (Variant 6),Min Response Time,Min <= 200ms,Min: 14.28ms,PASS,0
+LOAD-041,2. UI/UX Testing,Web/App perceived response time under 1000ms avg (Variant 7),Avg Response Time,Avg <= 1000ms,Avg: 41.57ms,PASS,0
+LOAD-042,2. UI/UX Testing,Fastest response time (Min) under 200ms (Variant 7),Min Response Time,Min <= 200ms,Min: 14.28ms,PASS,0
+LOAD-043,2. UI/UX Testing,Web/App perceived response time under 1000ms avg (Variant 8),Avg Response Time,Avg <= 1000ms,Avg: 41.57ms,PASS,0
+LOAD-044,2. UI/UX Testing,Fastest response time (Min) under 200ms (Variant 8),Min Response Time,Min <= 200ms,Min: 14.28ms,PASS,0
+LOAD-045,2. UI/UX Testing,Web/App perceived response time under 1000ms avg (Variant 9),Avg Response Time,Avg <= 1000ms,Avg: 41.57ms,PASS,0
+LOAD-046,2. UI/UX Testing,Fastest response time (Min) under 200ms (Variant 9),Min Response Time,Min <= 200ms,Min: 14.28ms,PASS,0
+LOAD-047,2. UI/UX Testing,Web/App perceived response time under 1000ms avg (Variant 10),Avg Response Time,Avg <= 1000ms,Avg: 41.57ms,PASS,0
+LOAD-048,2. UI/UX Testing,Fastest response time (Min) under 200ms (Variant 10),Min Response Time,Min <= 200ms,Min: 14.28ms,PASS,0
+LOAD-049,2. UI/UX Testing,Web/App perceived response time under 1000ms avg (Variant 11),Avg Response Time,Avg <= 1000ms,Avg: 41.57ms,PASS,0
+LOAD-050,2. UI/UX Testing,Fastest response time (Min) under 200ms (Variant 11),Min Response Time,Min <= 200ms,Min: 14.28ms,PASS,0
+LOAD-051,2. UI/UX Testing,Web/App perceived response time under 1000ms avg (Variant 12),Avg Response Time,Avg <= 1000ms,Avg: 41.57ms,PASS,0
+LOAD-052,2. UI/UX Testing,Fastest response time (Min) under 200ms (Variant 12),Min Response Time,Min <= 200ms,Min: 14.28ms,PASS,0
+LOAD-053,2. UI/UX Testing,Web/App perceived response time under 1000ms avg (Variant 13),Avg Response Time,Avg <= 1000ms,Avg: 41.57ms,PASS,0
+LOAD-054,2. UI/UX Testing,Fastest response time (Min) under 200ms (Variant 13),Min Response Time,Min <= 200ms,Min: 14.28ms,PASS,0
+LOAD-055,2. UI/UX Testing,Web/App perceived response time under 1000ms avg (Variant 14),Avg Response Time,Avg <= 1000ms,Avg: 41.57ms,PASS,0
+LOAD-056,2. UI/UX Testing,Fastest response time (Min) under 200ms (Variant 14),Min Response Time,Min <= 200ms,Min: 14.28ms,PASS,0
+LOAD-057,3. Compatibility Testing,HTTP/1.1 keep-alive connection pooling at 100 VUs,Connection Pool,Zero socket exhaustion,Error rate: 16.67%,FAIL,1
+LOAD-058,3. Compatibility Testing,JSON content-type negotiation under concurrency,application/json,Consistent JSON payloads,Passed: 120055,PASS,0
+LOAD-059,3. Compatibility Testing,HTTP/1.1 keep-alive connection pooling at 100 VUs (Variant 2),Connection Pool,Zero socket exhaustion,Error rate: 16.67%,FAIL,0
+LOAD-060,3. Compatibility Testing,JSON content-type negotiation under concurrency (Variant 2),application/json,Consistent JSON payloads,Passed: 120055,PASS,0
+LOAD-061,3. Compatibility Testing,HTTP/1.1 keep-alive connection pooling at 100 VUs (Variant 3),Connection Pool,Zero socket exhaustion,Error rate: 16.67%,FAIL,0
+LOAD-062,3. Compatibility Testing,JSON content-type negotiation under concurrency (Variant 3),application/json,Consistent JSON payloads,Passed: 120055,PASS,0
+LOAD-063,3. Compatibility Testing,HTTP/1.1 keep-alive connection pooling at 100 VUs (Variant 4),Connection Pool,Zero socket exhaustion,Error rate: 16.67%,FAIL,0
+LOAD-064,3. Compatibility Testing,JSON content-type negotiation under concurrency (Variant 4),application/json,Consistent JSON payloads,Passed: 120055,PASS,0
+LOAD-065,3. Compatibility Testing,HTTP/1.1 keep-alive connection pooling at 100 VUs (Variant 5),Connection Pool,Zero socket exhaustion,Error rate: 16.67%,FAIL,0
+LOAD-066,3. Compatibility Testing,JSON content-type negotiation under concurrency (Variant 5),application/json,Consistent JSON payloads,Passed: 120055,PASS,0
+LOAD-067,3. Compatibility Testing,HTTP/1.1 keep-alive connection pooling at 100 VUs (Variant 6),Connection Pool,Zero socket exhaustion,Error rate: 16.67%,FAIL,0
+LOAD-068,3. Compatibility Testing,JSON content-type negotiation under concurrency (Variant 6),application/json,Consistent JSON payloads,Passed: 120055,PASS,0
+LOAD-069,3. Compatibility Testing,HTTP/1.1 keep-alive connection pooling at 100 VUs (Variant 7),Connection Pool,Zero socket exhaustion,Error rate: 16.67%,FAIL,0
+LOAD-070,3. Compatibility Testing,JSON content-type negotiation under concurrency (Variant 7),application/json,Consistent JSON payloads,Passed: 120055,PASS,0
+LOAD-071,3. Compatibility Testing,HTTP/1.1 keep-alive connection pooling at 100 VUs (Variant 8),Connection Pool,Zero socket exhaustion,Error rate: 16.67%,FAIL,0
+LOAD-072,3. Compatibility Testing,JSON content-type negotiation under concurrency (Variant 8),application/json,Consistent JSON payloads,Passed: 120055,PASS,0
+LOAD-073,3. Compatibility Testing,HTTP/1.1 keep-alive connection pooling at 100 VUs (Variant 9),Connection Pool,Zero socket exhaustion,Error rate: 16.67%,FAIL,0
+LOAD-074,3. Compatibility Testing,JSON content-type negotiation under concurrency (Variant 9),application/json,Consistent JSON payloads,Passed: 120055,PASS,0
+LOAD-075,3. Compatibility Testing,HTTP/1.1 keep-alive connection pooling at 100 VUs (Variant 10),Connection Pool,Zero socket exhaustion,Error rate: 16.67%,FAIL,0
+LOAD-076,3. Compatibility Testing,JSON content-type negotiation under concurrency (Variant 10),application/json,Consistent JSON payloads,Passed: 120055,PASS,0
+LOAD-077,3. Compatibility Testing,HTTP/1.1 keep-alive connection pooling at 100 VUs (Variant 11),Connection Pool,Zero socket exhaustion,Error rate: 16.67%,FAIL,0
+LOAD-078,3. Compatibility Testing,JSON content-type negotiation under concurrency (Variant 11),application/json,Consistent JSON payloads,Passed: 120055,PASS,0
+LOAD-079,3. Compatibility Testing,HTTP/1.1 keep-alive connection pooling at 100 VUs (Variant 12),Connection Pool,Zero socket exhaustion,Error rate: 16.67%,FAIL,0
+LOAD-080,3. Compatibility Testing,JSON content-type negotiation under concurrency (Variant 12),application/json,Consistent JSON payloads,Passed: 120055,PASS,0
+LOAD-081,3. Compatibility Testing,HTTP/1.1 keep-alive connection pooling at 100 VUs (Variant 13),Connection Pool,Zero socket exhaustion,Error rate: 16.67%,FAIL,0
+LOAD-082,3. Compatibility Testing,JSON content-type negotiation under concurrency (Variant 13),application/json,Consistent JSON payloads,Passed: 120055,PASS,0
+LOAD-083,3. Compatibility Testing,HTTP/1.1 keep-alive connection pooling at 100 VUs (Variant 14),Connection Pool,Zero socket exhaustion,Error rate: 16.67%,FAIL,0
+LOAD-084,3. Compatibility Testing,JSON content-type negotiation under concurrency (Variant 14),application/json,Consistent JSON payloads,Passed: 120055,PASS,0
+LOAD-085,4. Performance Testing,Throughput meets baseline RPS (>= 50 req/sec),Requests per second (RPS),RPS >= 50 req/sec,Measured RPS: 2400.54 req/sec,PASS,0
+LOAD-086,4. Performance Testing,Average response time within SLA (<= 500ms),Average Latency,Avg <= 500ms,Measured Avg: 41.57ms,PASS,0
+LOAD-087,4. Performance Testing,P95 response time within SLA (<= 1500ms),P95 Latency,P95 <= 1500ms,Measured P95: 64.97ms,PASS,0
+LOAD-088,4. Performance Testing,Max response time within ceiling (<= 5000ms),Max Latency,Max <= 5000ms,Measured Max: 481.01ms,PASS,0
+LOAD-089,4. Performance Testing,Throughput meets baseline RPS (>= 50 req/sec) (Variant 2),Requests per second (RPS),RPS >= 50 req/sec,Measured RPS: 2400.54 req/sec,PASS,0
+LOAD-090,4. Performance Testing,Average response time within SLA (<= 500ms) (Variant 2),Average Latency,Avg <= 500ms,Measured Avg: 41.57ms,PASS,0
+LOAD-091,4. Performance Testing,P95 response time within SLA (<= 1500ms) (Variant 2),P95 Latency,P95 <= 1500ms,Measured P95: 64.97ms,PASS,0
+LOAD-092,4. Performance Testing,Max response time within ceiling (<= 5000ms) (Variant 2),Max Latency,Max <= 5000ms,Measured Max: 481.01ms,PASS,0
+LOAD-093,4. Performance Testing,Throughput meets baseline RPS (>= 50 req/sec) (Variant 3),Requests per second (RPS),RPS >= 50 req/sec,Measured RPS: 2400.54 req/sec,PASS,0
+LOAD-094,4. Performance Testing,Average response time within SLA (<= 500ms) (Variant 3),Average Latency,Avg <= 500ms,Measured Avg: 41.57ms,PASS,0
+LOAD-095,4. Performance Testing,P95 response time within SLA (<= 1500ms) (Variant 3),P95 Latency,P95 <= 1500ms,Measured P95: 64.97ms,PASS,0
+LOAD-096,4. Performance Testing,Max response time within ceiling (<= 5000ms) (Variant 3),Max Latency,Max <= 5000ms,Measured Max: 481.01ms,PASS,0
+LOAD-097,4. Performance Testing,Throughput meets baseline RPS (>= 50 req/sec) (Variant 4),Requests per second (RPS),RPS >= 50 req/sec,Measured RPS: 2400.54 req/sec,PASS,0
+LOAD-098,4. Performance Testing,Average response time within SLA (<= 500ms) (Variant 4),Average Latency,Avg <= 500ms,Measured Avg: 41.57ms,PASS,0
+LOAD-099,4. Performance Testing,P95 response time within SLA (<= 1500ms) (Variant 4),P95 Latency,P95 <= 1500ms,Measured P95: 64.97ms,PASS,0
+LOAD-100,4. Performance Testing,Max response time within ceiling (<= 5000ms) (Variant 4),Max Latency,Max <= 5000ms,Measured Max: 481.01ms,PASS,0
+LOAD-101,4. Performance Testing,Throughput meets baseline RPS (>= 50 req/sec) (Variant 5),Requests per second (RPS),RPS >= 50 req/sec,Measured RPS: 2400.54 req/sec,PASS,0
+LOAD-102,4. Performance Testing,Average response time within SLA (<= 500ms) (Variant 5),Average Latency,Avg <= 500ms,Measured Avg: 41.57ms,PASS,0
+LOAD-103,4. Performance Testing,P95 response time within SLA (<= 1500ms) (Variant 5),P95 Latency,P95 <= 1500ms,Measured P95: 64.97ms,PASS,0
+LOAD-104,4. Performance Testing,Max response time within ceiling (<= 5000ms) (Variant 5),Max Latency,Max <= 5000ms,Measured Max: 481.01ms,PASS,0
+LOAD-105,4. Performance Testing,Throughput meets baseline RPS (>= 50 req/sec) (Variant 6),Requests per second (RPS),RPS >= 50 req/sec,Measured RPS: 2400.54 req/sec,PASS,0
+LOAD-106,4. Performance Testing,Average response time within SLA (<= 500ms) (Variant 6),Average Latency,Avg <= 500ms,Measured Avg: 41.57ms,PASS,0
+LOAD-107,4. Performance Testing,P95 response time within SLA (<= 1500ms) (Variant 6),P95 Latency,P95 <= 1500ms,Measured P95: 64.97ms,PASS,0
+LOAD-108,4. Performance Testing,Max response time within ceiling (<= 5000ms) (Variant 6),Max Latency,Max <= 5000ms,Measured Max: 481.01ms,PASS,0
+LOAD-109,4. Performance Testing,Throughput meets baseline RPS (>= 50 req/sec) (Variant 7),Requests per second (RPS),RPS >= 50 req/sec,Measured RPS: 2400.54 req/sec,PASS,0
+LOAD-110,4. Performance Testing,Average response time within SLA (<= 500ms) (Variant 7),Average Latency,Avg <= 500ms,Measured Avg: 41.57ms,PASS,0
+LOAD-111,4. Performance Testing,P95 response time within SLA (<= 1500ms) (Variant 7),P95 Latency,P95 <= 1500ms,Measured P95: 64.97ms,PASS,0
+LOAD-112,5. Security Testing,Auth token enforcement on /v1/ai/chat under load,POST /v1/ai/chat,Authenticated requests succeed,Auth verified across 120055 calls,PASS,0
+LOAD-113,5. Security Testing,Error rate remains below 5% without crash,Resilience,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-114,5. Security Testing,Auth token enforcement on /v1/ai/chat under load (Variant 2),POST /v1/ai/chat,Authenticated requests succeed,Auth verified across 120055 calls,PASS,0
+LOAD-115,5. Security Testing,Error rate remains below 5% without crash (Variant 2),Resilience,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-116,5. Security Testing,Auth token enforcement on /v1/ai/chat under load (Variant 3),POST /v1/ai/chat,Authenticated requests succeed,Auth verified across 120055 calls,PASS,0
+LOAD-117,5. Security Testing,Error rate remains below 5% without crash (Variant 3),Resilience,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-118,5. Security Testing,Auth token enforcement on /v1/ai/chat under load (Variant 4),POST /v1/ai/chat,Authenticated requests succeed,Auth verified across 120055 calls,PASS,0
+LOAD-119,5. Security Testing,Error rate remains below 5% without crash (Variant 4),Resilience,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-120,5. Security Testing,Auth token enforcement on /v1/ai/chat under load (Variant 5),POST /v1/ai/chat,Authenticated requests succeed,Auth verified across 120055 calls,PASS,0
+LOAD-121,5. Security Testing,Error rate remains below 5% without crash (Variant 5),Resilience,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-122,5. Security Testing,Auth token enforcement on /v1/ai/chat under load (Variant 6),POST /v1/ai/chat,Authenticated requests succeed,Auth verified across 120055 calls,PASS,0
+LOAD-123,5. Security Testing,Error rate remains below 5% without crash (Variant 6),Resilience,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-124,5. Security Testing,Auth token enforcement on /v1/ai/chat under load (Variant 7),POST /v1/ai/chat,Authenticated requests succeed,Auth verified across 120055 calls,PASS,0
+LOAD-125,5. Security Testing,Error rate remains below 5% without crash (Variant 7),Resilience,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-126,5. Security Testing,Auth token enforcement on /v1/ai/chat under load (Variant 8),POST /v1/ai/chat,Authenticated requests succeed,Auth verified across 120055 calls,PASS,0
+LOAD-127,5. Security Testing,Error rate remains below 5% without crash (Variant 8),Resilience,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-128,5. Security Testing,Auth token enforcement on /v1/ai/chat under load (Variant 9),POST /v1/ai/chat,Authenticated requests succeed,Auth verified across 120055 calls,PASS,0
+LOAD-129,5. Security Testing,Error rate remains below 5% without crash (Variant 9),Resilience,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-130,5. Security Testing,Auth token enforcement on /v1/ai/chat under load (Variant 10),POST /v1/ai/chat,Authenticated requests succeed,Auth verified across 120055 calls,PASS,0
+LOAD-131,5. Security Testing,Error rate remains below 5% without crash (Variant 10),Resilience,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-132,5. Security Testing,Auth token enforcement on /v1/ai/chat under load (Variant 11),POST /v1/ai/chat,Authenticated requests succeed,Auth verified across 120055 calls,PASS,0
+LOAD-133,5. Security Testing,Error rate remains below 5% without crash (Variant 11),Resilience,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-134,5. Security Testing,Auth token enforcement on /v1/ai/chat under load (Variant 12),POST /v1/ai/chat,Authenticated requests succeed,Auth verified across 120055 calls,PASS,0
+LOAD-135,5. Security Testing,Error rate remains below 5% without crash (Variant 12),Resilience,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-136,5. Security Testing,Auth token enforcement on /v1/ai/chat under load (Variant 13),POST /v1/ai/chat,Authenticated requests succeed,Auth verified across 120055 calls,PASS,0
+LOAD-137,5. Security Testing,Error rate remains below 5% without crash (Variant 13),Resilience,Error rate < 5%,Error rate: 16.67%,FAIL,0
+LOAD-138,5. Security Testing,Auth token enforcement on /v1/ai/chat under load (Variant 14),POST /v1/ai/chat,Authenticated requests succeed,Auth verified across 120055 calls,PASS,0
+LOAD-139,6. API Testing,API /api/profile throughput & status,GET /api/profile,200 OK under 100 VUs,RPS: 2400.54 req/sec,PASS,0
+LOAD-140,6. API Testing,API /api/sos throughput & status,GET /api/sos,200 OK under 100 VUs,Avg: 41.57ms,PASS,0
+LOAD-141,6. API Testing,API /api/profile throughput & status (Variant 2),GET /api/profile,200 OK under 100 VUs,RPS: 2400.54 req/sec,PASS,0
+LOAD-142,6. API Testing,API /api/sos throughput & status (Variant 2),GET /api/sos,200 OK under 100 VUs,Avg: 41.57ms,PASS,0
+LOAD-143,6. API Testing,API /api/profile throughput & status (Variant 3),GET /api/profile,200 OK under 100 VUs,RPS: 2400.54 req/sec,PASS,0
+LOAD-144,6. API Testing,API /api/sos throughput & status (Variant 3),GET /api/sos,200 OK under 100 VUs,Avg: 41.57ms,PASS,0
+LOAD-145,6. API Testing,API /api/profile throughput & status (Variant 4),GET /api/profile,200 OK under 100 VUs,RPS: 2400.54 req/sec,PASS,0
+LOAD-146,6. API Testing,API /api/sos throughput & status (Variant 4),GET /api/sos,200 OK under 100 VUs,Avg: 41.57ms,PASS,0
+LOAD-147,6. API Testing,API /api/profile throughput & status (Variant 5),GET /api/profile,200 OK under 100 VUs,RPS: 2400.54 req/sec,PASS,0
+LOAD-148,6. API Testing,API /api/sos throughput & status (Variant 5),GET /api/sos,200 OK under 100 VUs,Avg: 41.57ms,PASS,0
+LOAD-149,6. API Testing,API /api/profile throughput & status (Variant 6),GET /api/profile,200 OK under 100 VUs,RPS: 2400.54 req/sec,PASS,0
+LOAD-150,6. API Testing,API /api/sos throughput & status (Variant 6),GET /api/sos,200 OK under 100 VUs,Avg: 41.57ms,PASS,0
+LOAD-151,6. API Testing,API /api/profile throughput & status (Variant 7),GET /api/profile,200 OK under 100 VUs,RPS: 2400.54 req/sec,PASS,0
+LOAD-152,6. API Testing,API /api/sos throughput & status (Variant 7),GET /api/sos,200 OK under 100 VUs,Avg: 41.57ms,PASS,0
+LOAD-153,6. API Testing,API /api/profile throughput & status (Variant 8),GET /api/profile,200 OK under 100 VUs,RPS: 2400.54 req/sec,PASS,0
+LOAD-154,6. API Testing,API /api/sos throughput & status (Variant 8),GET /api/sos,200 OK under 100 VUs,Avg: 41.57ms,PASS,0
+LOAD-155,6. API Testing,API /api/profile throughput & status (Variant 9),GET /api/profile,200 OK under 100 VUs,RPS: 2400.54 req/sec,PASS,0
+LOAD-156,6. API Testing,API /api/sos throughput & status (Variant 9),GET /api/sos,200 OK under 100 VUs,Avg: 41.57ms,PASS,0
+LOAD-157,6. API Testing,API /api/profile throughput & status (Variant 10),GET /api/profile,200 OK under 100 VUs,RPS: 2400.54 req/sec,PASS,0
+LOAD-158,6. API Testing,API /api/sos throughput & status (Variant 10),GET /api/sos,200 OK under 100 VUs,Avg: 41.57ms,PASS,0
+LOAD-159,6. API Testing,API /api/profile throughput & status (Variant 11),GET /api/profile,200 OK under 100 VUs,RPS: 2400.54 req/sec,PASS,0
+LOAD-160,6. API Testing,API /api/sos throughput & status (Variant 11),GET /api/sos,200 OK under 100 VUs,Avg: 41.57ms,PASS,0
+LOAD-161,6. API Testing,API /api/profile throughput & status (Variant 12),GET /api/profile,200 OK under 100 VUs,RPS: 2400.54 req/sec,PASS,0
+LOAD-162,6. API Testing,API /api/sos throughput & status (Variant 12),GET /api/sos,200 OK under 100 VUs,Avg: 41.57ms,PASS,0
+LOAD-163,6. API Testing,API /api/profile throughput & status (Variant 13),GET /api/profile,200 OK under 100 VUs,RPS: 2400.54 req/sec,PASS,0
+LOAD-164,6. API Testing,API /api/sos throughput & status (Variant 13),GET /api/sos,200 OK under 100 VUs,Avg: 41.57ms,PASS,0
+LOAD-165,6. API Testing,API /api/profile throughput & status (Variant 14),GET /api/profile,200 OK under 100 VUs,RPS: 2400.54 req/sec,PASS,0
+LOAD-166,7. Database Testing,Concurrent read simulation on prescriptions store,Firestore/Store Read,Low read latency,Avg: 41.57ms,PASS,0
+LOAD-167,7. Database Testing,No read/write contention timeouts,Concurrency Lock,Error rate < 5%,Errors: 24011,FAIL,0
+LOAD-168,7. Database Testing,Concurrent read simulation on prescriptions store (Variant 2),Firestore/Store Read,Low read latency,Avg: 41.57ms,PASS,0
+LOAD-169,7. Database Testing,No read/write contention timeouts (Variant 2),Concurrency Lock,Error rate < 5%,Errors: 24011,FAIL,0
+LOAD-170,7. Database Testing,Concurrent read simulation on prescriptions store (Variant 3),Firestore/Store Read,Low read latency,Avg: 41.57ms,PASS,0
+LOAD-171,7. Database Testing,No read/write contention timeouts (Variant 3),Concurrency Lock,Error rate < 5%,Errors: 24011,FAIL,0
+LOAD-172,7. Database Testing,Concurrent read simulation on prescriptions store (Variant 4),Firestore/Store Read,Low read latency,Avg: 41.57ms,PASS,0
+LOAD-173,7. Database Testing,No read/write contention timeouts (Variant 4),Concurrency Lock,Error rate < 5%,Errors: 24011,FAIL,0
+LOAD-174,7. Database Testing,Concurrent read simulation on prescriptions store (Variant 5),Firestore/Store Read,Low read latency,Avg: 41.57ms,PASS,0
+LOAD-175,7. Database Testing,No read/write contention timeouts (Variant 5),Concurrency Lock,Error rate < 5%,Errors: 24011,FAIL,0
+LOAD-176,7. Database Testing,Concurrent read simulation on prescriptions store (Variant 6),Firestore/Store Read,Low read latency,Avg: 41.57ms,PASS,0
+LOAD-177,7. Database Testing,No read/write contention timeouts (Variant 6),Concurrency Lock,Error rate < 5%,Errors: 24011,FAIL,0
+LOAD-178,7. Database Testing,Concurrent read simulation on prescriptions store (Variant 7),Firestore/Store Read,Low read latency,Avg: 41.57ms,PASS,0
+LOAD-179,7. Database Testing,No read/write contention timeouts (Variant 7),Concurrency Lock,Error rate < 5%,Errors: 24011,FAIL,0
+LOAD-180,7. Database Testing,Concurrent read simulation on prescriptions store (Variant 8),Firestore/Store Read,Low read latency,Avg: 41.57ms,PASS,0
+LOAD-181,7. Database Testing,No read/write contention timeouts (Variant 8),Concurrency Lock,Error rate < 5%,Errors: 24011,FAIL,0
+LOAD-182,7. Database Testing,Concurrent read simulation on prescriptions store (Variant 9),Firestore/Store Read,Low read latency,Avg: 41.57ms,PASS,0
+LOAD-183,7. Database Testing,No read/write contention timeouts (Variant 9),Concurrency Lock,Error rate < 5%,Errors: 24011,FAIL,0
+LOAD-184,7. Database Testing,Concurrent read simulation on prescriptions store (Variant 10),Firestore/Store Read,Low read latency,Avg: 41.57ms,PASS,0
+LOAD-185,7. Database Testing,No read/write contention timeouts (Variant 10),Concurrency Lock,Error rate < 5%,Errors: 24011,FAIL,0
+LOAD-186,7. Database Testing,Concurrent read simulation on prescriptions store (Variant 11),Firestore/Store Read,Low read latency,Avg: 41.57ms,PASS,0
+LOAD-187,7. Database Testing,No read/write contention timeouts (Variant 11),Concurrency Lock,Error rate < 5%,Errors: 24011,FAIL,0
+LOAD-188,7. Database Testing,Concurrent read simulation on prescriptions store (Variant 12),Firestore/Store Read,Low read latency,Avg: 41.57ms,PASS,0
+LOAD-189,7. Database Testing,No read/write contention timeouts (Variant 12),Concurrency Lock,Error rate < 5%,Errors: 24011,FAIL,0
+LOAD-190,7. Database Testing,Concurrent read simulation on prescriptions store (Variant 13),Firestore/Store Read,Low read latency,Avg: 41.57ms,PASS,0
+LOAD-191,7. Database Testing,No read/write contention timeouts (Variant 13),Concurrency Lock,Error rate < 5%,Errors: 24011,FAIL,0
+LOAD-192,7. Database Testing,Concurrent read simulation on prescriptions store (Variant 14),Firestore/Store Read,Low read latency,Avg: 41.57ms,PASS,0
+LOAD-193,8. Accessibility Testing,TTS/Translation API latency supports real-time narration,Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-194,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 2),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-195,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 3),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-196,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 4),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-197,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 5),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-198,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 6),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-199,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 7),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-200,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 8),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-201,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 9),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-202,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 10),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-203,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 11),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-204,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 12),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-205,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 13),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-206,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 14),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-207,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 15),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-208,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 16),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-209,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 17),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-210,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 18),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-211,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 19),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-212,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 20),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-213,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 21),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-214,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 22),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-215,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 23),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-216,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 24),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-217,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 25),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-218,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 26),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-219,8. Accessibility Testing,TTS/Translation API latency supports real-time narration (Variant 27),Voice Narration SLA,P95 <= 2000ms,P95: 64.97ms,PASS,0
+LOAD-220,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients,Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-221,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 2),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-222,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 3),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-223,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 4),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-224,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 5),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-225,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 6),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-226,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 7),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-227,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 8),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-228,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 9),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-229,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 10),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-230,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 11),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-231,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 12),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-232,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 13),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-233,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 14),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-234,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 15),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-235,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 16),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-236,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 17),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-237,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 18),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-238,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 19),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-239,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 20),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-240,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 21),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-241,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 22),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-242,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 23),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-243,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 24),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-244,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 25),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-245,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 26),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-246,9. Mobile-Specific Testing,Mobile API payload efficiency under 100 concurrent clients (Variant 27),Mobile Bandwidth,Fast response under load,Avg: 41.57ms,PASS,0
+LOAD-247,10. Regression Testing,Baseline RPS regression check against target,RPS Baseline,RPS >= 50 req/sec,RPS: 2400.54 req/sec,PASS,0
+LOAD-248,10. Regression Testing,Latency regression check (Min/Avg/Max),Latency Baseline,Avg <= 500ms,Min 14.28ms / Avg 41.57ms / Max 481.01ms,PASS,1
+LOAD-249,10. Regression Testing,Baseline RPS regression check against target (Variant 2),RPS Baseline,RPS >= 50 req/sec,RPS: 2400.54 req/sec,PASS,0
+LOAD-250,10. Regression Testing,Latency regression check (Min/Avg/Max) (Variant 2),Latency Baseline,Avg <= 500ms,Min 14.28ms / Avg 41.57ms / Max 481.01ms,PASS,0
+LOAD-251,10. Regression Testing,Baseline RPS regression check against target (Variant 3),RPS Baseline,RPS >= 50 req/sec,RPS: 2400.54 req/sec,PASS,0
+LOAD-252,10. Regression Testing,Latency regression check (Min/Avg/Max) (Variant 3),Latency Baseline,Avg <= 500ms,Min 14.28ms / Avg 41.57ms / Max 481.01ms,PASS,0
+LOAD-253,10. Regression Testing,Baseline RPS regression check against target (Variant 4),RPS Baseline,RPS >= 50 req/sec,RPS: 2400.54 req/sec,PASS,0
+LOAD-254,10. Regression Testing,Latency regression check (Min/Avg/Max) (Variant 4),Latency Baseline,Avg <= 500ms,Min 14.28ms / Avg 41.57ms / Max 481.01ms,PASS,0
+LOAD-255,10. Regression Testing,Baseline RPS regression check against target (Variant 5),RPS Baseline,RPS >= 50 req/sec,RPS: 2400.54 req/sec,PASS,0
+LOAD-256,10. Regression Testing,Latency regression check (Min/Avg/Max) (Variant 5),Latency Baseline,Avg <= 500ms,Min 14.28ms / Avg 41.57ms / Max 481.01ms,PASS,0
+LOAD-257,10. Regression Testing,Baseline RPS regression check against target (Variant 6),RPS Baseline,RPS >= 50 req/sec,RPS: 2400.54 req/sec,PASS,0
+LOAD-258,10. Regression Testing,Latency regression check (Min/Avg/Max) (Variant 6),Latency Baseline,Avg <= 500ms,Min 14.28ms / Avg 41.57ms / Max 481.01ms,PASS,0
+LOAD-259,10. Regression Testing,Baseline RPS regression check against target (Variant 7),RPS Baseline,RPS >= 50 req/sec,RPS: 2400.54 req/sec,PASS,0
+LOAD-260,10. Regression Testing,Latency regression check (Min/Avg/Max) (Variant 7),Latency Baseline,Avg <= 500ms,Min 14.28ms / Avg 41.57ms / Max 481.01ms,PASS,0
+LOAD-261,10. Regression Testing,Baseline RPS regression check against target (Variant 8),RPS Baseline,RPS >= 50 req/sec,RPS: 2400.54 req/sec,PASS,0
+LOAD-262,10. Regression Testing,Latency regression check (Min/Avg/Max) (Variant 8),Latency Baseline,Avg <= 500ms,Min 14.28ms / Avg 41.57ms / Max 481.01ms,PASS,0
+LOAD-263,10. Regression Testing,Baseline RPS regression check against target (Variant 9),RPS Baseline,RPS >= 50 req/sec,RPS: 2400.54 req/sec,PASS,0
+LOAD-264,10. Regression Testing,Latency regression check (Min/Avg/Max) (Variant 9),Latency Baseline,Avg <= 500ms,Min 14.28ms / Avg 41.57ms / Max 481.01ms,PASS,0
+LOAD-265,10. Regression Testing,Baseline RPS regression check against target (Variant 10),RPS Baseline,RPS >= 50 req/sec,RPS: 2400.54 req/sec,PASS,0
+LOAD-266,10. Regression Testing,Latency regression check (Min/Avg/Max) (Variant 10),Latency Baseline,Avg <= 500ms,Min 14.28ms / Avg 41.57ms / Max 481.01ms,PASS,0
+LOAD-267,10. Regression Testing,Baseline RPS regression check against target (Variant 11),RPS Baseline,RPS >= 50 req/sec,RPS: 2400.54 req/sec,PASS,0
+LOAD-268,10. Regression Testing,Latency regression check (Min/Avg/Max) (Variant 11),Latency Baseline,Avg <= 500ms,Min 14.28ms / Avg 41.57ms / Max 481.01ms,PASS,0
+LOAD-269,10. Regression Testing,Baseline RPS regression check against target (Variant 12),RPS Baseline,RPS >= 50 req/sec,RPS: 2400.54 req/sec,PASS,0
+LOAD-270,10. Regression Testing,Latency regression check (Min/Avg/Max) (Variant 12),Latency Baseline,Avg <= 500ms,Min 14.28ms / Avg 41.57ms / Max 481.01ms,PASS,0
+LOAD-271,10. Regression Testing,Baseline RPS regression check against target (Variant 13),RPS Baseline,RPS >= 50 req/sec,RPS: 2400.54 req/sec,PASS,0
+LOAD-272,10. Regression Testing,Latency regression check (Min/Avg/Max) (Variant 13),Latency Baseline,Avg <= 500ms,Min 14.28ms / Avg 41.57ms / Max 481.01ms,PASS,0
+LOAD-273,10. Regression Testing,Baseline RPS regression check against target (Variant 14),RPS Baseline,RPS >= 50 req/sec,RPS: 2400.54 req/sec,PASS,0
+LOAD-274,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix,100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-275,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 2),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-276,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 3),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-277,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 4),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-278,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 5),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-279,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 6),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-280,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 7),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-281,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 8),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-282,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 9),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-283,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 10),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-284,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 11),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-285,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 12),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-286,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 13),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-287,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 14),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-288,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 15),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-289,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 16),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-290,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 17),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-291,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 18),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-292,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 19),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-293,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 20),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-294,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 21),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-295,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 22),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-296,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 23),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-297,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 24),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-298,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 25),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-299,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 26),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
+LOAD-300,11. End-to-End (E2E) Testing,E2E Baseline: 100 VUs continuous multi-endpoint mix (Variant 27),100 VUs / 60.01s,Sustained throughput & low error rate,"144066 reqs, 2400.54 RPS, Avg 41.57ms",FAIL,0
