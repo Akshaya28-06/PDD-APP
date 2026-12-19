@@ -74,18 +74,28 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Install Excel reporter dependency
+        working-directory: load-tests
+        run: npm install
+
       - name: Run 300-Case Website & Load Test Suites
         working-directory: test-suites-300
         run: |
           npm run test:website
           npm run test:load
 
-      - name: Upload 300-Case Reports
+      - name: Upload Website 300-Case Excel Report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: suites-300-reports
-          path: |
-            test-suites-300/reports/website-selenium-300-report.xlsx
-            test-suites-300/reports/load-testing-300-report.xlsx
+          name: website-300-excel-report
+          path: test-suites-300/reports/website-selenium-300-report.xlsx
+          retention-days: 30
+
+      - name: Upload Load Testing 300-Case Excel Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: load-testing-300-excel-report
+          path: test-suites-300/reports/load-testing-300-report.xlsx
           retention-days: 30
