@@ -1,0 +1,91 @@
+name: Android CI & 300-Case Suites
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  android-unit-tests-and-build:
+    name: Android Unit Tests & Debug Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: "17"
+          distribution: "temurin"
+          cache: "gradle"
+
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
+
+      - name: Run Android Unit Tests
+        run: ./gradlew testDebugUnitTest --no-daemon
+
+      - name: Build Debug APK
+        run: ./gradlew assembleDebug --no-daemon
+
+      - name: Upload Unit Test Results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-unit-test-results
+          path: app/build/test-results/testDebugUnitTest/
+          retention-days: 30
+
+      - name: Upload Debug APK
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-debug-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 30
+
+  backend-proxy-tests:
+    name: AI Proxy Unit Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run AI Proxy Tests
+        run: node --test backend/ai-proxy/test/proxy.test.mjs
+
+  suites-300-website-and-load:
+    name: 300-Case Website & Load Suites
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run 300-Case Website & Load Test Suites
+        working-directory: test-suites-300
+        run: |
+          npm run test:website
+          npm run test:load
+
+      - name: Upload 300-Case Reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: suites-300-reports
+          path: |
+            test-suites-300/reports/website-selenium-300-report.xlsx
+            test-suites-300/reports/load-testing-300-report.xlsx
+          retention-days: 30
