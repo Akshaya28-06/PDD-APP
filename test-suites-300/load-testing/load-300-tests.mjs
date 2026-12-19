@@ -94,7 +94,7 @@ async function runVirtualUser(endTimeMs, baseUrl, stats) {
           ep.method === "POST"
             ? { "Content-Type": "application/json", Authorization: "Bearer load-test-token" }
             : {},
-        body: ep.method === "POST" ? JSON.stringify({ prompt: "Check dosage" }) : undefined,
+        body: ep.method === "POST" ? JSON.stringify({ messages: [{ role: "user", content: "Check dosage" }] }) : undefined,
       });
       const elapsedMs = Number(process.hrtime.bigint() - startNs) / 1e6;
       stats.latencies.push(elapsedMs);

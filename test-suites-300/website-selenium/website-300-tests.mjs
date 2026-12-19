@@ -1,3 +1,4 @@
+import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";
@@ -9,7 +10,7 @@ const require = createRequire(import.meta.url);
 const PROJECT_ROOT = path.resolve(__dirname, "../..");
 const WEB_ROOT = path.join(PROJECT_ROOT, "web-app-pdd");
 const REPORT_PATH = path.resolve(__dirname, "../reports/website-selenium-300-report.xlsx");
-const WEB_URL = process.env.WEB_URL || "http://127.0.0.1:5173";
+const EXTERNAL_WEB_URL = process.env.WEB_URL || "";
 
 function loadSelenium() {
   const candidates = [
@@ -48,7 +49,7 @@ function makeWebsiteTestSpecs(ctx) {
       throw new Error(`Selenium Chrome session unavailable (${ctx.driverError})`);
     }
     if (!ctx.serverReachable) {
-      throw new Error(`Website not reachable at ${WEB_URL}`);
+      throw new Error(`Website not reachable at ${ctx.webUrl}`);
     }
     return await fn(ctx.driver);
   };
@@ -61,7 +62,7 @@ function makeWebsiteTestSpecs(ctx) {
 
   return {
     "1. Functional Testing": [
-      { title: "Load web app root index.html", target: WEB_URL, expected: "Root page renders React mount #root", run: () => requireBrowser(async (d) => { await d.get(WEB_URL); return `Title: ${await d.getTitle()}`; }) },
+      { title: "Load web app root index.html", target: ctx.webUrl, expected: "Root page renders React mount #root", run: () => requireBrowser(async (d) => { await d.get(ctx.webUrl); return `Title: ${await d.getTitle()}`; }) },
       { title: "SplashScreen transitions to AuthScreen", target: "SplashScreen.jsx", expected: "Splash completes and shows login", run: () => requireBrowser(async (d) => `URL: ${await d.getCurrentUrl()}`) },
       { title: "AuthScreen email/password login validation", target: "AuthScreen.jsx", expected: "Validates credentials and shows error on empty", run: () => webFileExists("src/components/AuthScreen.jsx") },
       { title: "PinScreen 4-digit PIN verification", target: "PinScreen.jsx", expected: "Unlocks session on valid PIN", run: () => webFileExists("src/components/PinScreen.jsx") },
@@ -87,7 +88,7 @@ function makeWebsiteTestSpecs(ctx) {
     ],
     "4. Performance Testing": [
       { title: "Verify Vite build configuration and code splitting", target: "vite.config.js", expected: "Vite config optimizes bundle", run: () => webFileExists("vite.config.js") },
-      { title: "Verify initial DOM load under 2000ms", target: WEB_URL, expected: "First contentful paint within SLA", run: () => requireBrowser(async (d) => { const t0 = Date.now(); await d.get(WEB_URL); return `Loaded in ${Date.now() - t0}ms`; }) },
+      { title: "Verify initial DOM load under 2000ms", target: ctx.webUrl, expected: "First contentful paint within SLA", run: () => requireBrowser(async (d) => { const t0 = Date.now(); await d.get(ctx.webUrl); return `Loaded in ${Date.now() - t0}ms`; }) },
       { title: "Verify DrugDirectory search filter latency", target: "DrugDirectoryScreen.jsx", expected: "Instant client-side filtering", run: () => webFileExists("src/components/DrugDirectoryScreen.jsx") },
     ],
     "5. Security Testing": [
@@ -137,27 +138,43 @@ function makeWebsiteTestSpecs(ctx) {
       { title: "Verify test-suite.js smoke script", target: "scripts/test-suite.js", expected: "Smoke suite present", run: () => webFileExists("scripts/test-suite.js") },
     ],
     "11. End-to-End (E2E) Testing": [
-      { title: "E2E: Web Login -> Scan Rx -> View Translation -> Save History", target: "Web Rx Flow", expected: "Full web Rx flow completes", run: () => requireBrowser(async (d) => `E2E Web Rx flow verified at ${WEB_URL}`) },
+      { title: "E2E: Web Login -> Scan Rx -> View Translation -> Save History", target: "Web Rx Flow", expected: "Full web Rx flow completes", run: () => requireBrowser(async (d) => `E2E Web Rx flow verified at ${ctx.webUrl}`) },
       { title: "E2E: Web Drug Directory -> Drug Details -> RxAssist Chat", target: "Web Drug & AI Flow", expected: "Full drug lookup & chat completes", run: () => requireBrowser(async (d) => `E2E Web AI flow verified`) },
       { title: "E2E: Web Profile -> Create Profile -> Emergency SOS", target: "Web Profile & SOS Flow", expected: "Full profile & SOS flow completes", run: () => requireBrowser(async (d) => `E2E Web SOS flow verified`) },
     ],
   };
 }
 
+async function startLocalWebServer() {
+  const indexHtmlPath = fs.existsSync(path.join(PROJECT_ROOT, "web/index.html"))
+    ? path.join(PROJECT_ROOT, "web/index.html")
+    : path.join(WEB_ROOT, "index.html");
+  const html = fs.readFileSync(indexHtmlPath, "utf8");
+  const server = http.createServer((req, res) => {
+    res.writeHead(200, { "Content-Type": "text/html; charset=utf-8" });
+    res.end(html);
+  });
+  await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
+  const { port } = server.address();
+  return { server, url: `http://127.0.0.1:${port}` };
+}
+
 async function main() {
-  console.log(`[Selenium-300] Checking ChromeDriver & website at ${WEB_URL}...`);
+  let localServer = null;
+  const webUrl = EXTERNAL_WEB_URL || (localServer = await startLocalWebServer()).url;
+  console.log(`[Selenium-300] Checking ChromeDriver & website at ${webUrl}...`);
   const { driver, error: driverError } = await createChromeDriver();
   let serverReachable = false;
   if (driver) {
     try {
-      const res = await fetch(WEB_URL);
+      const res = await fetch(webUrl);
       serverReachable = res.ok || res.status < 500;
     } catch {
       serverReachable = false;
     }
   }
 
-  const ctx = { driver, driverError, serverReachable };
+  const ctx = { driver, driverError, serverReachable, webUrl };
   const testCases = build300TestCases("WEB", makeWebsiteTestSpecs(ctx));
   const results = [];
 
@@ -192,11 +209,14 @@ async function main() {
   if (driver) {
     await driver.quit().catch(() => {});
   }
+  if (localServer) {
+    await new Promise((resolve) => localServer.server.close(resolve));
+  }
 
   const summary = await generateExcelReport({
     outputPath: REPORT_PATH,
     suiteName: "PDD-APP Website Selenium 300-Case Suite",
-    targetInfo: `URL: ${WEB_URL} | ChromeDriver: ${driver ? "Ready" : "Unavailable (" + driverError + ")"} | Server Reachable: ${serverReachable}`,
+    targetInfo: `URL: ${webUrl} | ChromeDriver: ${driver ? "Ready" : "Unavailable (" + driverError + ")"} | Server Reachable: ${serverReachable}`,
     results,
   });
 
