@@ -1,0 +1,62 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Deny all access by default
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    // User profile document: users/{uid}
+    match /users/{uid} {
+      allow read, delete: if isOwner(uid);
+      allow create, update: if isOwner(uid)
+        && (!('uid' in request.resource.data) || request.resource.data.uid == uid);
+
+      // Medical ID & profile sub-documents: users/{uid}/profile/medical_id
+      match /profile/{docId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && (!('userId' in request.resource.data) || request.resource.data.userId == uid);
+      }
+
+      // Prescriptions: users/{uid}/prescriptions/{prescriptionId}
+      match /prescriptions/{prescriptionId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.userId == uid;
+      }
+
+      // Family care members (owner-managed dependents): users/{uid}/family/{memberId}
+      match /family/{memberId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.userId == uid;
+      }
+
+      // AI Assistant chat sessions: users/{uid}/chats/{sessionId}/messages/{messageId}
+      match /chats/{sessionId}/messages/{messageId} {
+        allow read, write: if isOwner(uid);
+      }
+
+      // Emergency SOS alert audit records: users/{uid}/sos_alerts/{alertId}
+      // Clients can create and read their own SOS records, but cannot tamper with or delete them.
+      match /sos_alerts/{alertId} {
+        allow read: if isOwner(uid);
+        allow create: if isOwner(uid)
+          && request.resource.data.userId == uid
+          && request.resource.data.status == 'DISPATCHED';
+        allow update, delete: if false;
+      }
+    }
+  }
+}

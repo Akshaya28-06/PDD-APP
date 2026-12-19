@@ -1,0 +1,39 @@
+name: load tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  baseline-load-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Load Test dependencies
+        working-directory: load-tests
+        run: npm install
+
+      - name: Run Baseline/Load Test (100 VUs for 1 minute) & Generate Excel Report
+        working-directory: load-tests
+        env:
+          VUS: "100"
+          DURATION_SECONDS: "60"
+        run: npm test
+
+      - name: Upload Load Test Excel Report Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: load-test-excel-report
+          path: load-tests/reports/load-test-report.xlsx
+          retention-days: 30

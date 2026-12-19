@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "831778488595",
+    "project_id": "pdd-rx",
+    "storage_bucket": "pdd-rx.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:831778488595:android:9a4746d207ff43736c5ae6",
+        "android_client_info": {
+          "package_name": "com.pdd.A"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwhTB8F-Ft_9BIZIUHrVUybd_cLiFNeCg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:831778488595:android:9a4746d207ff43736c5ae6",
+        "android_client_info": {
+          "package_name": "com.example.pddapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwhTB8F-Ft_9BIZIUHrVUybd_cLiFNeCg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

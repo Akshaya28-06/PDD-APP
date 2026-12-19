@@ -1,0 +1,13 @@
+{
+  "name": "pddapp-load-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node load-test-runner.mjs",
+    "test:quick": "DURATION_SECONDS=5 node load-test-runner.mjs"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}

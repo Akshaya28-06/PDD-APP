@@ -1,0 +1,13 @@
+{
+  "name": "pddapp-selenium-tests",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node tests/login-tests.js"
+  },
+  "dependencies": {
+    "chromedriver": "^131.0.0",
+    "exceljs": "^4.4.0",
+    "selenium-webdriver": "^4.27.0"
+  }
+}

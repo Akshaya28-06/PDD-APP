@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PDD App Web Portal - Login</title>
+  <style>
+    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0f172a, #1e293b); color: #f8fafc; }
+    main#app { width: 100%; max-width: 420px; background: rgba(30, 41, 59, 0.9); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 16px; padding: 32px; box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+    h1 { margin: 0 0 8px; font-size: 1.5rem; }
+    p.sub { margin: 0 0 24px; color: #94a3b8; font-size: 0.9rem; }
+    label { display: block; margin-bottom: 6px; font-size: 0.85rem; color: #cbd5e1; }
+    input { width: 100%; padding: 10px 12px; margin-bottom: 16px; border-radius: 8px; border: 1px solid #334155; background: #0f172a; color: #f8fafc; }
+    button { width: 100%; padding: 12px; border: none; border-radius: 8px; background: #3b82f6; color: #fff; font-weight: 600; cursor: pointer; }
+    button:hover { background: #2563eb; }
+    #error-msg { color: #f87171; font-size: 0.85rem; margin-top: 12px; display: none; }
+    #dashboard { display: none; }
+    #logout-btn { background: #ef4444; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <main id="app">
+    <h1 id="page-title">PDD App Login</h1>
+    <p class="sub">Prescription &amp; Medication Safety Web Portal</p>
+    <form id="login-form">
+      <label for="email">Email Address</label>
+      <input id="email" name="email" type="email" placeholder="patient@example.com" autocomplete="email" />
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" placeholder="Enter password" autocomplete="current-password" />
+      <button id="login-btn" type="submit">Sign In</button>
+    </form>
+    <p id="error-msg"></p>
+    <section id="dashboard">
+      <h2 id="welcome-msg">Welcome, Patient</h2>
+      <p>Your prescriptions, Medical ID, and AI Clinical Assistant are ready.</p>
+      <button id="logout-btn" type="button">Sign Out</button>
+    </section>
+  </main>
+  <script>
+    const form = document.getElementById("login-form");
+    const err = document.getElementById("error-msg");
+    const dash = document.getElementById("dashboard");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const email = document.getElementById("email").value.trim();
+      const pwd = document.getElementById("password").value;
+      if (!email || !email.includes("@")) {
+        err.textContent = "Please enter a valid email address";
+        err.style.display = "block";
+        return;
+      }
+      if (!pwd || pwd.length < 6) {
+        err.textContent = "Password must be at least 6 characters";
+        err.style.display = "block";
+        return;
+      }
+      err.style.display = "none";
+      form.style.display = "none";
+      dash.style.display = "block";
+    });
+    document.getElementById("logout-btn").addEventListener("click", () => {
+      dash.style.display = "none";
+      form.style.display = "block";
+    });
+  </script>
+</body>
+</html>
