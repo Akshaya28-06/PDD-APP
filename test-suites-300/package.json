@@ -1,0 +1,12 @@
+{
+  "name": "pddapp-test-suites-300",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:app": "node app-appium/app-300-tests.mjs",
+    "test:website": "node website-selenium/website-300-tests.mjs",
+    "test:load": "node load-testing/load-300-tests.mjs",
+    "test:all": "node app-appium/app-300-tests.mjs && node website-selenium/website-300-tests.mjs && node load-testing/load-300-tests.mjs"
+  }
+}
